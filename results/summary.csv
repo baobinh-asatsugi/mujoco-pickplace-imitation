@@ -1,0 +1,17 @@
+condition,policy,episodes,success_rate,ci95_low,ci95_high,mean_steps_to_success,mean_final_goal_dist_m,latency_ms_per_action
+nominal,random,200,0.04,0.0204,0.0769,1.0,0.2428,0.0111
+nominal,expert,200,1.0,0.9812,1.0,17.64,0.0007,0.0257
+nominal,bc,200,0.99,0.9643,0.9973,18.42,0.0058,0.1647
+nominal,bc_dagger,200,0.91,0.8622,0.9423,18.91,0.0366,0.1573
+obs_noise_5mm,random,100,0.05,0.0215,0.1118,1.0,0.2456,0.0063
+obs_noise_5mm,expert,100,0.69,0.5937,0.7722,27.49,0.0706,0.0151
+obs_noise_5mm,bc,100,0.84,0.7558,0.899,19.07,0.0515,0.2629
+obs_noise_5mm,bc_dagger,100,0.81,0.7222,0.8749,22.05,0.0666,0.2683
+obs_noise_10mm,random,100,0.05,0.0215,0.1118,1.0,0.2456,0.0081
+obs_noise_10mm,expert,100,0.06,0.0278,0.1248,1.0,0.2373,0.0215
+obs_noise_10mm,bc,100,0.36,0.2727,0.4576,19.67,0.177,0.167
+obs_noise_10mm,bc_dagger,100,0.41,0.3187,0.508,22.95,0.1476,0.1323
+object_shift_5cm,random,100,0.01,0.0018,0.0545,1.0,0.2659,0.0089
+object_shift_5cm,expert,100,1.0,0.963,1.0,18.7,0.0008,0.0163
+object_shift_5cm,bc,100,0.95,0.8882,0.9785,19.18,0.0163,0.1368
+object_shift_5cm,bc_dagger,100,0.88,0.8019,0.93,19.86,0.0455,0.2125

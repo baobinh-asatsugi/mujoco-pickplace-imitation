@@ -1,0 +1,11 @@
+[project]
+name = "pickplace"
+version = "0.1.0"
+description = "Reliable pick-and-place in MuJoCo: an imitation learning benchmark"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["pickplace"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

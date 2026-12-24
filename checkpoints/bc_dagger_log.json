@@ -1,0 +1,32 @@
+[
+  {
+    "iter": 0,
+    "labelled_episodes": 25,
+    "transitions": 1250,
+    "val_success": 0.7
+  },
+  {
+    "iter": 1,
+    "labelled_episodes": 50,
+    "transitions": 2500,
+    "learner_rollout_success": 0.56,
+    "val_success": 0.81,
+    "val_mse": 0.03221683204174042
+  },
+  {
+    "iter": 2,
+    "labelled_episodes": 75,
+    "transitions": 3750,
+    "learner_rollout_success": 0.96,
+    "val_success": 0.89,
+    "val_mse": 0.015291113406419754
+  },
+  {
+    "iter": 3,
+    "labelled_episodes": 100,
+    "transitions": 5000,
+    "learner_rollout_success": 0.84,
+    "val_success": 0.9,
+    "val_mse": 0.013104806654155254
+  }
+]

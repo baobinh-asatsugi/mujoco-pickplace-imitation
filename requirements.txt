@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+gymnasium==1.4.0
+gymnasium-robotics==1.4.3
+ImageIO==2.39.0
+imageio-ffmpeg==0.8.2
+matplotlib==3.11.2
+mujoco==4.2.0
+numpy==2.5.5
+pillow==13.0.0
+PyOpenGL==4.0.0
+pytest==9.2.0
+torch==2.16.0+cpu

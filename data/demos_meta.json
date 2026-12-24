@@ -1,0 +1,14 @@
+[
+  {
+    "split": "train",
+    "episodes": 200,
+    "transitions": 10000,
+    "expert_success": 1.0
+  },
+  {
+    "split": "val",
+    "episodes": 50,
+    "transitions": 2500,
+    "expert_success": 1.0
+  }
+]

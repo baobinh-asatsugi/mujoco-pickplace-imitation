@@ -1,0 +1,301 @@
+{
+  "meta": {
+    "env": "FetchPickAndPlace-v4",
+    "max_steps": 50,
+    "test_seeds": "200000..",
+    "success": "info['is_success'] at the final step (block within 5 cm of goal)",
+    "latency": "policy call only, batch 1, torch 1 thread, CPU",
+    "machine": {
+      "cpu": "x86_64",
+      "python": "3.13.18",
+      "torch": "2.16.0+cpu"
+    }
+  },
+  "results": {
+    "nominal": {
+      "random": {
+        "episodes": 200,
+        "success_rate": 0.04,
+        "success_ci95": [
+          0.02040538715065641,
+          0.07693293829419882
+        ],
+        "mean_steps_to_success": 1.0,
+        "mean_final_goal_dist_m": 0.2428310101279771,
+        "median_final_goal_dist_m": 0.22940641618163043,
+        "latency_ms_per_action": 0.011134385199818552,
+        "failure_modes": {
+          "missed_object": 172,
+          "dropped_or_released": 12,
+          "pushed_no_grasp": 8,
+          "success": 8
+        }
+      },
+      "expert": {
+        "episodes": 200,
+        "success_rate": 1.0,
+        "success_ci95": [
+          0.9811539940816791,
+          1.0
+        ],
+        "mean_steps_to_success": 17.645,
+        "mean_final_goal_dist_m": 0.000692839867252191,
+        "median_final_goal_dist_m": 0.00042757732615733904,
+        "latency_ms_per_action": 0.025687928200454735,
+        "failure_modes": {
+          "success": 200
+        }
+      },
+      "bc": {
+        "episodes": 200,
+        "success_rate": 0.99,
+        "success_ci95": [
+          0.9642775148038205,
+          0.9972533993962251
+        ],
+        "mean_steps_to_success": 18.41919191919192,
+        "mean_final_goal_dist_m": 0.005842404068342744,
+        "median_final_goal_dist_m": 0.0023644463843152112,
+        "latency_ms_per_action": 0.1646708503993864,
+        "failure_modes": {
+          "success": 198,
+          "dropped_or_released": 1,
+          "held_not_at_goal": 1
+        }
+      },
+      "bc_dagger": {
+        "episodes": 200,
+        "success_rate": 0.91,
+        "success_ci95": [
+          0.8622332538615105,
+          0.9423130212854665
+        ],
+        "mean_steps_to_success": 18.906593406593405,
+        "mean_final_goal_dist_m": 0.036647400930154055,
+        "median_final_goal_dist_m": 0.004752461989231287,
+        "latency_ms_per_action": 0.15733146020039612,
+        "failure_modes": {
+          "success": 182,
+          "missed_object": 17,
+          "held_not_at_goal": 1
+        }
+      }
+    },
+    "obs_noise_5mm": {
+      "random": {
+        "episodes": 100,
+        "success_rate": 0.05,
+        "success_ci95": [
+          0.02154336145631356,
+          0.11175196527208817
+        ],
+        "mean_steps_to_success": 1.0,
+        "mean_final_goal_dist_m": 0.24559555200225386,
+        "median_final_goal_dist_m": 0.23973272601983908,
+        "latency_ms_per_action": 0.0062892107992638556,
+        "failure_modes": {
+          "missed_object": 84,
+          "dropped_or_released": 7,
+          "pushed_no_grasp": 4,
+          "success": 5
+        }
+      },
+      "expert": {
+        "episodes": 100,
+        "success_rate": 0.69,
+        "success_ci95": [
+          0.5937376052204429,
+          0.7722043679386762
+        ],
+        "mean_steps_to_success": 27.492753623188406,
+        "mean_final_goal_dist_m": 0.0705573496043591,
+        "median_final_goal_dist_m": 0.00813873046381451,
+        "latency_ms_per_action": 0.015128470201807432,
+        "failure_modes": {
+          "success": 69,
+          "dropped_or_released": 26,
+          "held_not_at_goal": 5
+        }
+      },
+      "bc": {
+        "episodes": 100,
+        "success_rate": 0.84,
+        "success_ci95": [
+          0.7557955544110557,
+          0.8990479765052628
+        ],
+        "mean_steps_to_success": 19.071428571428573,
+        "mean_final_goal_dist_m": 0.051544782207253316,
+        "median_final_goal_dist_m": 0.015795848513562784,
+        "latency_ms_per_action": 0.26291344800031313,
+        "failure_modes": {
+          "success": 84,
+          "dropped_or_released": 15,
+          "held_not_at_goal": 1
+        }
+      },
+      "bc_dagger": {
+        "episodes": 100,
+        "success_rate": 0.81,
+        "success_ci95": [
+          0.7222097592919214,
+          0.8748534600729574
+        ],
+        "mean_steps_to_success": 22.049382716049383,
+        "mean_final_goal_dist_m": 0.06660646698199932,
+        "median_final_goal_dist_m": 0.012552056889074703,
+        "latency_ms_per_action": 0.2683385377995819,
+        "failure_modes": {
+          "success": 81,
+          "missed_object": 10,
+          "dropped_or_released": 5,
+          "held_not_at_goal": 4
+        }
+      }
+    },
+    "obs_noise_10mm": {
+      "random": {
+        "episodes": 100,
+        "success_rate": 0.05,
+        "success_ci95": [
+          0.02154336145631356,
+          0.11175196527208817
+        ],
+        "mean_steps_to_success": 1.0,
+        "mean_final_goal_dist_m": 0.24559555200225386,
+        "median_final_goal_dist_m": 0.23973272601983908,
+        "latency_ms_per_action": 0.00811049000010371,
+        "failure_modes": {
+          "missed_object": 84,
+          "dropped_or_released": 7,
+          "pushed_no_grasp": 4,
+          "success": 5
+        }
+      },
+      "expert": {
+        "episodes": 100,
+        "success_rate": 0.06,
+        "success_ci95": [
+          0.02778574526665662,
+          0.12476968531222507
+        ],
+        "mean_steps_to_success": 1.0,
+        "mean_final_goal_dist_m": 0.23734379417757975,
+        "median_final_goal_dist_m": 0.2327177123202681,
+        "latency_ms_per_action": 0.021478168200610527,
+        "failure_modes": {
+          "dropped_or_released": 19,
+          "missed_object": 75,
+          "success": 6
+        }
+      },
+      "bc": {
+        "episodes": 100,
+        "success_rate": 0.36,
+        "success_ci95": [
+          0.2727107459049014,
+          0.45764780018837914
+        ],
+        "mean_steps_to_success": 19.666666666666668,
+        "mean_final_goal_dist_m": 0.17701899262319748,
+        "median_final_goal_dist_m": 0.08820219837686402,
+        "latency_ms_per_action": 0.16704491599959964,
+        "failure_modes": {
+          "success": 36,
+          "dropped_or_released": 52,
+          "held_not_at_goal": 6,
+          "pushed_no_grasp": 5,
+          "missed_object": 1
+        }
+      },
+      "bc_dagger": {
+        "episodes": 100,
+        "success_rate": 0.41,
+        "success_ci95": [
+          0.31867157095664655,
+          0.5079874943890338
+        ],
+        "mean_steps_to_success": 22.951219512195124,
+        "mean_final_goal_dist_m": 0.14764519708662602,
+        "median_final_goal_dist_m": 0.10856137885554923,
+        "latency_ms_per_action": 0.132265705799432,
+        "failure_modes": {
+          "success": 41,
+          "missed_object": 16,
+          "dropped_or_released": 33,
+          "held_not_at_goal": 4,
+          "pushed_no_grasp": 6
+        }
+      }
+    },
+    "object_shift_5cm": {
+      "random": {
+        "episodes": 100,
+        "success_rate": 0.01,
+        "success_ci95": [
+          0.0017673865655472645,
+          0.0544875247609346
+        ],
+        "mean_steps_to_success": 1.0,
+        "mean_final_goal_dist_m": 0.26594125057177587,
+        "median_final_goal_dist_m": 0.23960513133787598,
+        "latency_ms_per_action": 0.008938656799978162,
+        "failure_modes": {
+          "missed_object": 85,
+          "dropped_or_released": 6,
+          "pushed_no_grasp": 8,
+          "success": 1
+        }
+      },
+      "expert": {
+        "episodes": 100,
+        "success_rate": 1.0,
+        "success_ci95": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "mean_steps_to_success": 18.7,
+        "mean_final_goal_dist_m": 0.0007713508139060665,
+        "median_final_goal_dist_m": 0.00047769971956070697,
+        "latency_ms_per_action": 0.016329158000189636,
+        "failure_modes": {
+          "success": 100
+        }
+      },
+      "bc": {
+        "episodes": 100,
+        "success_rate": 0.95,
+        "success_ci95": [
+          0.8882480347279118,
+          0.9784566385436864
+        ],
+        "mean_steps_to_success": 19.178947368421053,
+        "mean_final_goal_dist_m": 0.016339043983546762,
+        "median_final_goal_dist_m": 0.003135641990707829,
+        "latency_ms_per_action": 0.13676570060090398,
+        "failure_modes": {
+          "success": 95,
+          "dropped_or_released": 4,
+          "held_not_at_goal": 1
+        }
+      },
+      "bc_dagger": {
+        "episodes": 100,
+        "success_rate": 0.88,
+        "success_ci95": [
+          0.8018773199709163,
+          0.9300066263473222
+        ],
+        "mean_steps_to_success": 19.863636363636363,
+        "mean_final_goal_dist_m": 0.04554508097690164,
+        "median_final_goal_dist_m": 0.005415378067797764,
+        "latency_ms_per_action": 0.21252909999982422,
+        "failure_modes": {
+          "success": 88,
+          "missed_object": 10,
+          "dropped_or_released": 2
+        }
+      }
+    }
+  }
+}
