@@ -1,0 +1,338 @@
+[
+  {
+    "intervention": "none",
+    "force": 245,
+    "train_seed": 0,
+    "success": 0.8645833333333334,
+    "outcomes": {
+      "grasp_transport_success": 83,
+      "dropped": 3,
+      "held_not_at_goal": 7,
+      "never_grasped": 3
+    }
+  },
+  {
+    "intervention": "none",
+    "force": 245,
+    "train_seed": 1,
+    "success": 0.6458333333333334,
+    "outcomes": {
+      "held_not_at_goal": 14,
+      "grasp_transport_success": 62,
+      "never_grasped": 17,
+      "dropped": 3
+    }
+  },
+  {
+    "intervention": "none",
+    "force": 245,
+    "train_seed": 2,
+    "success": 0.75,
+    "outcomes": {
+      "grasp_transport_success": 72,
+      "never_grasped": 18,
+      "held_not_at_goal": 3,
+      "success_without_grasp": 1,
+      "dropped": 2
+    }
+  },
+  {
+    "intervention": "delay_all",
+    "force": 245,
+    "train_seed": 0,
+    "success": 0.875,
+    "outcomes": {
+      "grasp_transport_success": 84,
+      "held_not_at_goal": 6,
+      "never_grasped": 6
+    }
+  },
+  {
+    "intervention": "delay_all",
+    "force": 245,
+    "train_seed": 1,
+    "success": 0.90625,
+    "outcomes": {
+      "grasp_transport_success": 87,
+      "held_not_at_goal": 8,
+      "never_grasped": 1
+    }
+  },
+  {
+    "intervention": "delay_all",
+    "force": 245,
+    "train_seed": 2,
+    "success": 0.8125,
+    "outcomes": {
+      "grasp_transport_success": 78,
+      "never_grasped": 12,
+      "held_not_at_goal": 4,
+      "dropped": 2
+    }
+  },
+  {
+    "intervention": "delay_fingers_only",
+    "force": 245,
+    "train_seed": 0,
+    "success": 0.8541666666666666,
+    "outcomes": {
+      "grasp_transport_success": 82,
+      "never_grasped": 13,
+      "held_not_at_goal": 1
+    }
+  },
+  {
+    "intervention": "delay_fingers_only",
+    "force": 245,
+    "train_seed": 1,
+    "success": 0.5729166666666666,
+    "outcomes": {
+      "never_grasped": 35,
+      "grasp_transport_success": 55,
+      "held_not_at_goal": 4,
+      "dropped": 2
+    }
+  },
+  {
+    "intervention": "delay_fingers_only",
+    "force": 245,
+    "train_seed": 2,
+    "success": 0.6770833333333334,
+    "outcomes": {
+      "never_grasped": 29,
+      "grasp_transport_success": 65,
+      "held_not_at_goal": 2
+    }
+  },
+  {
+    "intervention": "delay_all_but_fingers",
+    "force": 245,
+    "train_seed": 0,
+    "success": 0.6875,
+    "outcomes": {
+      "grasp_transport_success": 66,
+      "held_not_at_goal": 8,
+      "dropped": 5,
+      "never_grasped": 17
+    }
+  },
+  {
+    "intervention": "delay_all_but_fingers",
+    "force": 245,
+    "train_seed": 1,
+    "success": 0.8229166666666666,
+    "outcomes": {
+      "grasp_transport_success": 79,
+      "held_not_at_goal": 7,
+      "dropped": 6,
+      "never_grasped": 4
+    }
+  },
+  {
+    "intervention": "delay_all_but_fingers",
+    "force": 245,
+    "train_seed": 2,
+    "success": 0.625,
+    "outcomes": {
+      "never_grasped": 28,
+      "grasp_transport_success": 60,
+      "held_not_at_goal": 3,
+      "success_without_grasp": 2,
+      "dropped": 3
+    }
+  },
+  {
+    "intervention": "wait_for_contact",
+    "force": 245,
+    "train_seed": 0,
+    "success": 0.9479166666666666,
+    "outcomes": {
+      "grasp_transport_success": 91,
+      "never_grasped": 3,
+      "held_not_at_goal": 1,
+      "dropped": 1
+    }
+  },
+  {
+    "intervention": "wait_for_contact",
+    "force": 245,
+    "train_seed": 1,
+    "success": 0.71875,
+    "outcomes": {
+      "held_not_at_goal": 6,
+      "grasp_transport_success": 69,
+      "never_grasped": 18,
+      "dropped": 2,
+      "success_without_grasp": 1
+    }
+  },
+  {
+    "intervention": "wait_for_contact",
+    "force": 245,
+    "train_seed": 2,
+    "success": 0.8229166666666666,
+    "outcomes": {
+      "grasp_transport_success": 79,
+      "held_not_at_goal": 3,
+      "never_grasped": 9,
+      "dropped": 4,
+      "success_without_grasp": 1
+    }
+  },
+  {
+    "intervention": "none",
+    "force": null,
+    "train_seed": 0,
+    "success": 1.0,
+    "outcomes": {
+      "grasp_transport_success": 96
+    }
+  },
+  {
+    "intervention": "none",
+    "force": null,
+    "train_seed": 1,
+    "success": 1.0,
+    "outcomes": {
+      "grasp_transport_success": 96
+    }
+  },
+  {
+    "intervention": "none",
+    "force": null,
+    "train_seed": 2,
+    "success": 0.9791666666666666,
+    "outcomes": {
+      "grasp_transport_success": 94,
+      "dropped": 1,
+      "never_grasped": 1
+    }
+  },
+  {
+    "intervention": "delay_all",
+    "force": null,
+    "train_seed": 0,
+    "success": 0.7916666666666666,
+    "outcomes": {
+      "never_grasped": 14,
+      "grasp_transport_success": 76,
+      "held_not_at_goal": 5,
+      "dropped": 1
+    }
+  },
+  {
+    "intervention": "delay_all",
+    "force": null,
+    "train_seed": 1,
+    "success": 0.7708333333333334,
+    "outcomes": {
+      "grasp_transport_success": 74,
+      "held_not_at_goal": 12,
+      "never_grasped": 10
+    }
+  },
+  {
+    "intervention": "delay_all",
+    "force": null,
+    "train_seed": 2,
+    "success": 0.8125,
+    "outcomes": {
+      "grasp_transport_success": 78,
+      "held_not_at_goal": 7,
+      "never_grasped": 11
+    }
+  },
+  {
+    "intervention": "delay_fingers_only",
+    "force": null,
+    "train_seed": 0,
+    "success": 1.0,
+    "outcomes": {
+      "grasp_transport_success": 96
+    }
+  },
+  {
+    "intervention": "delay_fingers_only",
+    "force": null,
+    "train_seed": 1,
+    "success": 0.9791666666666666,
+    "outcomes": {
+      "grasp_transport_success": 94,
+      "held_not_at_goal": 2
+    }
+  },
+  {
+    "intervention": "delay_fingers_only",
+    "force": null,
+    "train_seed": 2,
+    "success": 0.9166666666666666,
+    "outcomes": {
+      "grasp_transport_success": 88,
+      "never_grasped": 6,
+      "held_not_at_goal": 1,
+      "dropped": 1
+    }
+  },
+  {
+    "intervention": "delay_all_but_fingers",
+    "force": null,
+    "train_seed": 0,
+    "success": 0.96875,
+    "outcomes": {
+      "grasp_transport_success": 93,
+      "held_not_at_goal": 2,
+      "never_grasped": 1
+    }
+  },
+  {
+    "intervention": "delay_all_but_fingers",
+    "force": null,
+    "train_seed": 1,
+    "success": 0.71875,
+    "outcomes": {
+      "held_not_at_goal": 16,
+      "never_grasped": 11,
+      "grasp_transport_success": 69
+    }
+  },
+  {
+    "intervention": "delay_all_but_fingers",
+    "force": null,
+    "train_seed": 2,
+    "success": 0.9166666666666666,
+    "outcomes": {
+      "grasp_transport_success": 88,
+      "held_not_at_goal": 8
+    }
+  },
+  {
+    "intervention": "wait_for_contact",
+    "force": null,
+    "train_seed": 0,
+    "success": 1.0,
+    "outcomes": {
+      "grasp_transport_success": 96
+    }
+  },
+  {
+    "intervention": "wait_for_contact",
+    "force": null,
+    "train_seed": 1,
+    "success": 1.0,
+    "outcomes": {
+      "grasp_transport_success": 96
+    }
+  },
+  {
+    "intervention": "wait_for_contact",
+    "force": null,
+    "train_seed": 2,
+    "success": 0.9583333333333334,
+    "outcomes": {
+      "grasp_transport_success": 92,
+      "success_without_grasp": 1,
+      "never_grasped": 2,
+      "dropped": 1
+    }
+  }
+]

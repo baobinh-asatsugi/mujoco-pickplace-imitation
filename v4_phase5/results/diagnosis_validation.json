@@ -1,0 +1,939 @@
+[
+  {
+    "grip": "original",
+    "sensors": "nominal",
+    "train_seed": 0,
+    "success": 0.9680851063829787,
+    "outcomes": {
+      "grasp_transport_success": 91,
+      "held_not_at_goal": 3
+    },
+    "block_z_vs_grip_at_close_mm": -21.19198506209016,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 42.33832306604861
+  },
+  {
+    "grip": "original",
+    "sensors": "nominal",
+    "train_seed": 1,
+    "success": 0.9787234042553191,
+    "outcomes": {
+      "grasp_transport_success": 92,
+      "held_not_at_goal": 1,
+      "dropped": 1
+    },
+    "block_z_vs_grip_at_close_mm": -24.168193003430954,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 42.33430095557974
+  },
+  {
+    "grip": "original",
+    "sensors": "nominal",
+    "train_seed": 2,
+    "success": 0.9574468085106383,
+    "outcomes": {
+      "grasp_transport_success": 90,
+      "never_grasped": 2,
+      "dropped": 1,
+      "held_not_at_goal": 1
+    },
+    "block_z_vs_grip_at_close_mm": -25.160130750339434,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 42.338268677499904
+  },
+  {
+    "grip": "original",
+    "sensors": "bias_5mm",
+    "train_seed": 0,
+    "success": 0.9893617021276596,
+    "outcomes": {
+      "grasp_transport_success": 93,
+      "held_not_at_goal": 1
+    },
+    "block_z_vs_grip_at_close_mm": -21.07002489020382,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 41.54004800339686
+  },
+  {
+    "grip": "original",
+    "sensors": "bias_5mm",
+    "train_seed": 1,
+    "success": 0.9893617021276596,
+    "outcomes": {
+      "grasp_transport_success": 93,
+      "held_not_at_goal": 1
+    },
+    "block_z_vs_grip_at_close_mm": -25.848438283751662,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 41.48390131242608
+  },
+  {
+    "grip": "original",
+    "sensors": "bias_5mm",
+    "train_seed": 2,
+    "success": 0.9787234042553191,
+    "outcomes": {
+      "grasp_transport_success": 92,
+      "held_not_at_goal": 1,
+      "never_grasped": 1
+    },
+    "block_z_vs_grip_at_close_mm": -24.666161813595018,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 41.47271245592712
+  },
+  {
+    "grip": "original",
+    "sensors": "drift_10mm",
+    "train_seed": 0,
+    "success": 0.9787234042553191,
+    "outcomes": {
+      "grasp_transport_success": 92,
+      "held_not_at_goal": 2
+    },
+    "block_z_vs_grip_at_close_mm": -21.292577329331042,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 41.81287791066356
+  },
+  {
+    "grip": "original",
+    "sensors": "drift_10mm",
+    "train_seed": 1,
+    "success": 0.9042553191489362,
+    "outcomes": {
+      "grasp_transport_success": 85,
+      "held_not_at_goal": 9
+    },
+    "block_z_vs_grip_at_close_mm": -24.073920276919626,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 42.33476818647673
+  },
+  {
+    "grip": "original",
+    "sensors": "drift_10mm",
+    "train_seed": 2,
+    "success": 0.9680851063829787,
+    "outcomes": {
+      "grasp_transport_success": 91,
+      "never_grasped": 2,
+      "held_not_at_goal": 1
+    },
+    "block_z_vs_grip_at_close_mm": -24.611585171457975,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 42.163220794060514
+  },
+  {
+    "grip": "original",
+    "sensors": "delay_1",
+    "train_seed": 0,
+    "success": 0.8297872340425532,
+    "outcomes": {
+      "grasp_transport_success": 78,
+      "held_not_at_goal": 5,
+      "never_grasped": 11
+    },
+    "block_z_vs_grip_at_close_mm": -27.78944939876235,
+    "steps_close_to_contact": 4.0,
+    "steps_close_to_lift": 5.0,
+    "width_2_steps_after_close_mm": 104.9452509798088
+  },
+  {
+    "grip": "original",
+    "sensors": "delay_1",
+    "train_seed": 1,
+    "success": 0.7127659574468085,
+    "outcomes": {
+      "grasp_transport_success": 67,
+      "held_not_at_goal": 17,
+      "never_grasped": 10
+    },
+    "block_z_vs_grip_at_close_mm": -27.812954079796143,
+    "steps_close_to_contact": 4.0,
+    "steps_close_to_lift": 6.0,
+    "width_2_steps_after_close_mm": 100.05693103124844
+  },
+  {
+    "grip": "original",
+    "sensors": "delay_1",
+    "train_seed": 2,
+    "success": 0.7659574468085106,
+    "outcomes": {
+      "grasp_transport_success": 72,
+      "held_not_at_goal": 14,
+      "never_grasped": 8
+    },
+    "block_z_vs_grip_at_close_mm": -30.513136348981813,
+    "steps_close_to_contact": 4.0,
+    "steps_close_to_lift": 6.0,
+    "width_2_steps_after_close_mm": 104.94525822081408
+  },
+  {
+    "grip": "original",
+    "sensors": "combined_low",
+    "train_seed": 0,
+    "success": 0.776595744680851,
+    "outcomes": {
+      "grasp_transport_success": 73,
+      "held_not_at_goal": 10,
+      "never_grasped": 9,
+      "dropped": 2
+    },
+    "block_z_vs_grip_at_close_mm": -29.10968555404758,
+    "steps_close_to_contact": 3.0,
+    "steps_close_to_lift": 5.0,
+    "width_2_steps_after_close_mm": 104.94522691381712
+  },
+  {
+    "grip": "original",
+    "sensors": "combined_low",
+    "train_seed": 1,
+    "success": 0.6702127659574468,
+    "outcomes": {
+      "grasp_transport_success": 63,
+      "held_not_at_goal": 25,
+      "never_grasped": 6
+    },
+    "block_z_vs_grip_at_close_mm": -27.593002041028242,
+    "steps_close_to_contact": 4.0,
+    "steps_close_to_lift": 5.0,
+    "width_2_steps_after_close_mm": 103.29378696926
+  },
+  {
+    "grip": "original",
+    "sensors": "combined_low",
+    "train_seed": 2,
+    "success": 0.7553191489361702,
+    "outcomes": {
+      "grasp_transport_success": 71,
+      "never_grasped": 8,
+      "held_not_at_goal": 15
+    },
+    "block_z_vs_grip_at_close_mm": -31.641101493605273,
+    "steps_close_to_contact": 4.0,
+    "steps_close_to_lift": 6.0,
+    "width_2_steps_after_close_mm": 104.68959937872515
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "nominal",
+    "train_seed": 0,
+    "success": 0.8191489361702128,
+    "outcomes": {
+      "grasp_transport_success": 77,
+      "never_grasped": 2,
+      "held_not_at_goal": 9,
+      "dropped": 6
+    },
+    "block_z_vs_grip_at_close_mm": -21.271758301227905,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 66.14935681302231
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "nominal",
+    "train_seed": 1,
+    "success": 0.6702127659574468,
+    "outcomes": {
+      "grasp_transport_success": 63,
+      "dropped": 6,
+      "never_grasped": 14,
+      "held_not_at_goal": 10,
+      "success_without_grasp": 1
+    },
+    "block_z_vs_grip_at_close_mm": -34.062028068735984,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 66.14470390781922
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "nominal",
+    "train_seed": 2,
+    "success": 0.6914893617021277,
+    "outcomes": {
+      "grasp_transport_success": 65,
+      "never_grasped": 22,
+      "dropped": 2,
+      "held_not_at_goal": 5
+    },
+    "block_z_vs_grip_at_close_mm": -32.82109480791276,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 66.14933492072714
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "bias_5mm",
+    "train_seed": 0,
+    "success": 0.7872340425531915,
+    "outcomes": {
+      "grasp_transport_success": 74,
+      "held_not_at_goal": 9,
+      "dropped": 4,
+      "never_grasped": 7
+    },
+    "block_z_vs_grip_at_close_mm": -21.813378839743297,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 66.14958525355215
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "bias_5mm",
+    "train_seed": 1,
+    "success": 0.5638297872340425,
+    "outcomes": {
+      "never_grasped": 17,
+      "grasp_transport_success": 53,
+      "held_not_at_goal": 19,
+      "dropped": 5
+    },
+    "block_z_vs_grip_at_close_mm": -33.74901153441917,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 66.14502354060382
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "bias_5mm",
+    "train_seed": 2,
+    "success": 0.723404255319149,
+    "outcomes": {
+      "grasp_transport_success": 68,
+      "never_grasped": 23,
+      "held_not_at_goal": 2,
+      "dropped": 1
+    },
+    "block_z_vs_grip_at_close_mm": -31.805048868656456,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 66.14933957929779
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "drift_10mm",
+    "train_seed": 0,
+    "success": 0.7872340425531915,
+    "outcomes": {
+      "grasp_transport_success": 74,
+      "dropped": 6,
+      "held_not_at_goal": 12,
+      "never_grasped": 2
+    },
+    "block_z_vs_grip_at_close_mm": -22.905919585327254,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 66.14934638494157
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "drift_10mm",
+    "train_seed": 1,
+    "success": 0.5638297872340425,
+    "outcomes": {
+      "grasp_transport_success": 53,
+      "never_grasped": 14,
+      "dropped": 5,
+      "held_not_at_goal": 22
+    },
+    "block_z_vs_grip_at_close_mm": -33.78246065380888,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 66.14481315384236
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "drift_10mm",
+    "train_seed": 2,
+    "success": 0.7021276595744681,
+    "outcomes": {
+      "grasp_transport_success": 66,
+      "never_grasped": 20,
+      "held_not_at_goal": 6,
+      "dropped": 2
+    },
+    "block_z_vs_grip_at_close_mm": -32.904888150740916,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 66.1493528972306
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "delay_1",
+    "train_seed": 0,
+    "success": 0.7872340425531915,
+    "outcomes": {
+      "grasp_transport_success": 74,
+      "held_not_at_goal": 11,
+      "never_grasped": 5,
+      "dropped": 3,
+      "success_without_grasp": 1
+    },
+    "block_z_vs_grip_at_close_mm": -23.63666506090634,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 66.1448447008194
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "delay_1",
+    "train_seed": 1,
+    "success": 0.851063829787234,
+    "outcomes": {
+      "grasp_transport_success": 80,
+      "held_not_at_goal": 10,
+      "never_grasped": 4
+    },
+    "block_z_vs_grip_at_close_mm": -13.422764502674571,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 4.0,
+    "width_2_steps_after_close_mm": 66.14501588953996
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "delay_1",
+    "train_seed": 2,
+    "success": 0.8191489361702128,
+    "outcomes": {
+      "grasp_transport_success": 77,
+      "never_grasped": 9,
+      "held_not_at_goal": 8
+    },
+    "block_z_vs_grip_at_close_mm": -20.654712170920966,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 4.0,
+    "width_2_steps_after_close_mm": 66.14522645064241
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "combined_low",
+    "train_seed": 0,
+    "success": 0.7872340425531915,
+    "outcomes": {
+      "grasp_transport_success": 74,
+      "held_not_at_goal": 8,
+      "never_grasped": 8,
+      "dropped": 4
+    },
+    "block_z_vs_grip_at_close_mm": -22.382169371416044,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 66.14518207468528
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "combined_low",
+    "train_seed": 1,
+    "success": 0.7553191489361702,
+    "outcomes": {
+      "grasp_transport_success": 71,
+      "held_not_at_goal": 21,
+      "dropped": 1,
+      "never_grasped": 1
+    },
+    "block_z_vs_grip_at_close_mm": -12.764704559331431,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 4.0,
+    "width_2_steps_after_close_mm": 66.14508079424475
+  },
+  {
+    "grip": "245N cap + light fingers",
+    "sensors": "combined_low",
+    "train_seed": 2,
+    "success": 0.8617021276595744,
+    "outcomes": {
+      "grasp_transport_success": 81,
+      "never_grasped": 8,
+      "held_not_at_goal": 5
+    },
+    "block_z_vs_grip_at_close_mm": -21.262578398536153,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 4.0,
+    "width_2_steps_after_close_mm": 66.14522526128306
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "nominal",
+    "train_seed": 0,
+    "success": 0.1276595744680851,
+    "outcomes": {
+      "never_grasped": 74,
+      "grasp_transport_success": 12,
+      "held_not_at_goal": 4,
+      "dropped": 4
+    },
+    "block_z_vs_grip_at_close_mm": -41.78105162919071,
+    "steps_close_to_contact": 6.0,
+    "steps_close_to_lift": 0.0,
+    "width_2_steps_after_close_mm": 71.3574740291286
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "nominal",
+    "train_seed": 1,
+    "success": 0.031914893617021274,
+    "outcomes": {
+      "never_grasped": 82,
+      "held_not_at_goal": 2,
+      "grasp_transport_success": 3,
+      "success_without_grasp": 1,
+      "dropped": 6
+    },
+    "block_z_vs_grip_at_close_mm": -41.00759539975629,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 1.0,
+    "width_2_steps_after_close_mm": 72.97844731465605
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "nominal",
+    "train_seed": 2,
+    "success": 0.05319148936170213,
+    "outcomes": {
+      "never_grasped": 88,
+      "grasp_transport_success": 5,
+      "held_not_at_goal": 1
+    },
+    "block_z_vs_grip_at_close_mm": -40.36398223093914,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 69.4925063102006
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "bias_5mm",
+    "train_seed": 0,
+    "success": 0.0851063829787234,
+    "outcomes": {
+      "grasp_transport_success": 8,
+      "never_grasped": 79,
+      "dropped": 7
+    },
+    "block_z_vs_grip_at_close_mm": -42.2149299121817,
+    "steps_close_to_contact": 8.0,
+    "steps_close_to_lift": 0.0,
+    "width_2_steps_after_close_mm": 68.77209500355532
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "bias_5mm",
+    "train_seed": 1,
+    "success": 0.02127659574468085,
+    "outcomes": {
+      "never_grasped": 78,
+      "dropped": 9,
+      "grasp_transport_success": 2,
+      "held_not_at_goal": 5
+    },
+    "block_z_vs_grip_at_close_mm": -40.24886367035446,
+    "steps_close_to_contact": 3.0,
+    "steps_close_to_lift": 1.0,
+    "width_2_steps_after_close_mm": 79.81130453240925
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "bias_5mm",
+    "train_seed": 2,
+    "success": 0.06382978723404255,
+    "outcomes": {
+      "never_grasped": 86,
+      "grasp_transport_success": 6,
+      "dropped": 1,
+      "held_not_at_goal": 1
+    },
+    "block_z_vs_grip_at_close_mm": -40.53683888663018,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 72.71039305036463
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "drift_10mm",
+    "train_seed": 0,
+    "success": 0.11702127659574468,
+    "outcomes": {
+      "grasp_transport_success": 11,
+      "never_grasped": 76,
+      "dropped": 4,
+      "held_not_at_goal": 3
+    },
+    "block_z_vs_grip_at_close_mm": -41.35537426394647,
+    "steps_close_to_contact": 7.0,
+    "steps_close_to_lift": 0.0,
+    "width_2_steps_after_close_mm": 72.03166390325771
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "drift_10mm",
+    "train_seed": 1,
+    "success": 0.010638297872340425,
+    "outcomes": {
+      "never_grasped": 79,
+      "grasp_transport_success": 1,
+      "dropped": 8,
+      "held_not_at_goal": 5,
+      "success_without_grasp": 1
+    },
+    "block_z_vs_grip_at_close_mm": -41.41175105693185,
+    "steps_close_to_contact": -1.5,
+    "steps_close_to_lift": 1.0,
+    "width_2_steps_after_close_mm": 74.7921261262607
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "drift_10mm",
+    "train_seed": 2,
+    "success": 0.0425531914893617,
+    "outcomes": {
+      "never_grasped": 88,
+      "dropped": 2,
+      "grasp_transport_success": 4
+    },
+    "block_z_vs_grip_at_close_mm": -40.38441969862153,
+    "steps_close_to_contact": 2.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 66.70154170904524
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "delay_1",
+    "train_seed": 0,
+    "success": 0.010638297872340425,
+    "outcomes": {
+      "never_grasped": 88,
+      "held_not_at_goal": 2,
+      "grasp_transport_success": 1,
+      "success_without_grasp": 2,
+      "dropped": 1
+    },
+    "block_z_vs_grip_at_close_mm": -36.30559216546605,
+    "steps_close_to_contact": -3.0,
+    "steps_close_to_lift": 0.0,
+    "width_2_steps_after_close_mm": 82.73358564376144
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "delay_1",
+    "train_seed": 1,
+    "success": 0.02127659574468085,
+    "outcomes": {
+      "never_grasped": 75,
+      "dropped": 14,
+      "held_not_at_goal": 2,
+      "grasp_transport_success": 2,
+      "success_without_grasp": 1
+    },
+    "block_z_vs_grip_at_close_mm": -9.288302460156661,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 4.0,
+    "width_2_steps_after_close_mm": 76.22420784618892
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "delay_1",
+    "train_seed": 2,
+    "success": 0.031914893617021274,
+    "outcomes": {
+      "never_grasped": 87,
+      "held_not_at_goal": 1,
+      "grasp_transport_success": 3,
+      "success_without_grasp": 2,
+      "dropped": 1
+    },
+    "block_z_vs_grip_at_close_mm": -26.00796592700011,
+    "steps_close_to_contact": -0.5,
+    "steps_close_to_lift": 1.0,
+    "width_2_steps_after_close_mm": 87.82535344387918
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "combined_low",
+    "train_seed": 0,
+    "success": 0.010638297872340425,
+    "outcomes": {
+      "never_grasped": 88,
+      "held_not_at_goal": 1,
+      "grasp_transport_success": 1,
+      "success_without_grasp": 1,
+      "dropped": 3
+    },
+    "block_z_vs_grip_at_close_mm": -36.46153017842957,
+    "steps_close_to_contact": 0.0,
+    "steps_close_to_lift": 0.0,
+    "width_2_steps_after_close_mm": 81.15967792070825
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "combined_low",
+    "train_seed": 1,
+    "success": 0.031914893617021274,
+    "outcomes": {
+      "never_grasped": 75,
+      "dropped": 10,
+      "held_not_at_goal": 5,
+      "grasp_transport_success": 3,
+      "success_without_grasp": 1
+    },
+    "block_z_vs_grip_at_close_mm": -17.594924139203826,
+    "steps_close_to_contact": 4.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 81.00854122152451
+  },
+  {
+    "grip": "245N cap only",
+    "sensors": "combined_low",
+    "train_seed": 2,
+    "success": 0.02127659574468085,
+    "outcomes": {
+      "dropped": 1,
+      "never_grasped": 89,
+      "grasp_transport_success": 2,
+      "held_not_at_goal": 2
+    },
+    "block_z_vs_grip_at_close_mm": -23.33802991453085,
+    "steps_close_to_contact": -2.0,
+    "steps_close_to_lift": 1.5,
+    "width_2_steps_after_close_mm": 87.97738593322129
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "nominal",
+    "train_seed": 0,
+    "success": 0.9574468085106383,
+    "outcomes": {
+      "grasp_transport_success": 90,
+      "never_grasped": 2,
+      "held_not_at_goal": 2
+    },
+    "block_z_vs_grip_at_close_mm": -20.637413399142435,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 1.0,
+    "width_2_steps_after_close_mm": 44.04220486938371
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "nominal",
+    "train_seed": 1,
+    "success": 0.9361702127659575,
+    "outcomes": {
+      "grasp_transport_success": 88,
+      "never_grasped": 6
+    },
+    "block_z_vs_grip_at_close_mm": -24.280805250711634,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 1.0,
+    "width_2_steps_after_close_mm": 44.02583538762401
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "nominal",
+    "train_seed": 2,
+    "success": 0.8085106382978723,
+    "outcomes": {
+      "grasp_transport_success": 76,
+      "never_grasped": 18
+    },
+    "block_z_vs_grip_at_close_mm": -24.87844360638175,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 44.15911531427034
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "bias_5mm",
+    "train_seed": 0,
+    "success": 0.9042553191489362,
+    "outcomes": {
+      "grasp_transport_success": 85,
+      "success_without_grasp": 1,
+      "never_grasped": 6,
+      "held_not_at_goal": 2
+    },
+    "block_z_vs_grip_at_close_mm": -21.329565537415384,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 1.0,
+    "width_2_steps_after_close_mm": 43.75148822188068
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "bias_5mm",
+    "train_seed": 1,
+    "success": 0.9574468085106383,
+    "outcomes": {
+      "grasp_transport_success": 90,
+      "never_grasped": 4
+    },
+    "block_z_vs_grip_at_close_mm": -25.057791703185366,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 1.0,
+    "width_2_steps_after_close_mm": 43.85643510313291
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "bias_5mm",
+    "train_seed": 2,
+    "success": 0.7446808510638298,
+    "outcomes": {
+      "never_grasped": 23,
+      "grasp_transport_success": 70,
+      "success_without_grasp": 1
+    },
+    "block_z_vs_grip_at_close_mm": -24.69010998077742,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 44.535500411773214
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "drift_10mm",
+    "train_seed": 0,
+    "success": 0.9042553191489362,
+    "outcomes": {
+      "grasp_transport_success": 85,
+      "held_not_at_goal": 3,
+      "never_grasped": 6
+    },
+    "block_z_vs_grip_at_close_mm": -21.521053103278092,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 1.0,
+    "width_2_steps_after_close_mm": 44.04236061288708
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "drift_10mm",
+    "train_seed": 1,
+    "success": 0.8829787234042553,
+    "outcomes": {
+      "grasp_transport_success": 83,
+      "held_not_at_goal": 9,
+      "never_grasped": 2
+    },
+    "block_z_vs_grip_at_close_mm": -24.34747120750699,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 1.0,
+    "width_2_steps_after_close_mm": 43.99774865818409
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "drift_10mm",
+    "train_seed": 2,
+    "success": 0.723404255319149,
+    "outcomes": {
+      "never_grasped": 23,
+      "grasp_transport_success": 68,
+      "success_without_grasp": 1,
+      "dropped": 1,
+      "held_not_at_goal": 1
+    },
+    "block_z_vs_grip_at_close_mm": -24.515631633823254,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 2.0,
+    "width_2_steps_after_close_mm": 44.06320833515996
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "delay_1",
+    "train_seed": 0,
+    "success": 0.7127659574468085,
+    "outcomes": {
+      "grasp_transport_success": 67,
+      "never_grasped": 18,
+      "held_not_at_goal": 6,
+      "dropped": 2,
+      "success_without_grasp": 1
+    },
+    "block_z_vs_grip_at_close_mm": -27.376026186292897,
+    "steps_close_to_contact": 3.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 112.66854833651482
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "delay_1",
+    "train_seed": 1,
+    "success": 0.5638297872340425,
+    "outcomes": {
+      "never_grasped": 26,
+      "grasp_transport_success": 53,
+      "held_not_at_goal": 13,
+      "dropped": 1,
+      "success_without_grasp": 1
+    },
+    "block_z_vs_grip_at_close_mm": -28.913247966231012,
+    "steps_close_to_contact": 3.0,
+    "steps_close_to_lift": 3.0,
+    "width_2_steps_after_close_mm": 108.41992501341937
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "delay_1",
+    "train_seed": 2,
+    "success": 0.6702127659574468,
+    "outcomes": {
+      "grasp_transport_success": 63,
+      "never_grasped": 20,
+      "held_not_at_goal": 10,
+      "dropped": 1
+    },
+    "block_z_vs_grip_at_close_mm": -31.700762266389766,
+    "steps_close_to_contact": 4.0,
+    "steps_close_to_lift": 5.0,
+    "width_2_steps_after_close_mm": 111.75833910368456
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "combined_low",
+    "train_seed": 0,
+    "success": 0.7021276595744681,
+    "outcomes": {
+      "never_grasped": 19,
+      "grasp_transport_success": 66,
+      "held_not_at_goal": 8,
+      "dropped": 1
+    },
+    "block_z_vs_grip_at_close_mm": -28.09770278722179,
+    "steps_close_to_contact": 3.0,
+    "steps_close_to_lift": 4.0,
+    "width_2_steps_after_close_mm": 111.77997707740852
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "combined_low",
+    "train_seed": 1,
+    "success": 0.44680851063829785,
+    "outcomes": {
+      "never_grasped": 34,
+      "grasp_transport_success": 42,
+      "held_not_at_goal": 18
+    },
+    "block_z_vs_grip_at_close_mm": -28.73968615140976,
+    "steps_close_to_contact": 1.0,
+    "steps_close_to_lift": 4.0,
+    "width_2_steps_after_close_mm": 60.36748260183808
+  },
+  {
+    "grip": "light fingers only",
+    "sensors": "combined_low",
+    "train_seed": 2,
+    "success": 0.6702127659574468,
+    "outcomes": {
+      "grasp_transport_success": 63,
+      "dropped": 2,
+      "never_grasped": 16,
+      "held_not_at_goal": 13
+    },
+    "block_z_vs_grip_at_close_mm": -31.157784585990946,
+    "steps_close_to_contact": 3.0,
+    "steps_close_to_lift": 4.0,
+    "width_2_steps_after_close_mm": 101.83661937887923
+  }
+]

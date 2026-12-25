@@ -1,0 +1,2941 @@
+{
+  "policies": {
+    "reference|original": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0006972725325978204,
+        "mean_steps_to_success": 20.84931506849315,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0006972725325978204,
+        "mean_steps_to_success": 20.84931506849315,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.9844444444444445,
+        "grasp_transport_success": 0.9817351598173516,
+        "ci95": [
+          0.95662100456621,
+          1.0
+        ],
+        "per_train_seed": [
+          0.9863013698630136,
+          0.9931506849315068,
+          0.9657534246575342
+        ],
+        "grasp_rate": 0.9908675799086758,
+        "success_goal_in_air": 0.9835390946502057,
+        "success_goal_on_table": 0.9794871794871794,
+        "mean_final_goal_dist_m": 0.009103212614544273,
+        "mean_steps_to_success": 18.955813953488374,
+        "outcomes": {
+          "grasp_transport_success": 430,
+          "trivial_success": 12,
+          "held_not_at_goal": 2,
+          "never_grasped": 3,
+          "dropped": 2,
+          "success_without_grasp": 1
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.004417639505491058,
+        "mean_steps_to_success": 18.961187214611872,
+        "outcomes": {
+          "grasp_transport_success": 438,
+          "trivial_success": 12
+        }
+      }
+    },
+    "edge_30mm|original": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.98,
+        "grasp_transport_success": 0.9794520547945206,
+        "ci95": [
+          0.952054794520548,
+          1.0
+        ],
+        "per_train_seed": [
+          0.9794520547945206
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.9629629629629629,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.008144530456149915,
+        "mean_steps_to_success": 23.916083916083917,
+        "outcomes": {
+          "grasp_transport_success": 143,
+          "dropped": 2,
+          "trivial_success": 4,
+          "held_not_at_goal": 1
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0008430063163518467,
+        "mean_steps_to_success": 22.84931506849315,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.5444444444444444,
+        "grasp_transport_success": 0.5273972602739726,
+        "ci95": [
+          0.3881278538812785,
+          0.6506849315068494
+        ],
+        "per_train_seed": [
+          0.6301369863013698,
+          0.5616438356164384,
+          0.3904109589041096
+        ],
+        "grasp_rate": 0.863013698630137,
+        "success_goal_in_air": 0.32510288065843623,
+        "success_goal_on_table": 0.7794871794871795,
+        "mean_final_goal_dist_m": 0.0773900677530067,
+        "mean_steps_to_success": 19.303030303030305,
+        "outcomes": {
+          "held_not_at_goal": 143,
+          "grasp_transport_success": 231,
+          "never_grasped": 58,
+          "trivial_success": 12,
+          "dropped": 4,
+          "success_without_grasp": 2
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.7933333333333333,
+        "grasp_transport_success": 0.7876712328767124,
+        "ci95": [
+          0.7259703196347033,
+          0.8493150684931506
+        ],
+        "per_train_seed": [
+          0.7534246575342466,
+          0.7808219178082192,
+          0.8287671232876712
+        ],
+        "grasp_rate": 0.8013698630136986,
+        "success_goal_in_air": 0.691358024691358,
+        "success_goal_on_table": 0.9076923076923077,
+        "mean_final_goal_dist_m": 0.06658511935817317,
+        "mean_steps_to_success": 20.51304347826087,
+        "outcomes": {
+          "grasp_transport_success": 345,
+          "never_grasped": 86,
+          "success_without_grasp": 1,
+          "trivial_lost": 1,
+          "trivial_success": 11,
+          "dropped": 3,
+          "held_not_at_goal": 3
+        }
+      }
+    },
+    "edge_40mm|original": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.000852620387359675,
+        "mean_steps_to_success": 19.267123287671232,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.000852620387359675,
+        "mean_steps_to_success": 19.267123287671232,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.8466666666666667,
+        "grasp_transport_success": 0.8378995433789954,
+        "ci95": [
+          0.7602739726027398,
+          0.910958904109589
+        ],
+        "per_train_seed": [
+          0.910958904109589,
+          0.7808219178082192,
+          0.821917808219178
+        ],
+        "grasp_rate": 0.9429223744292238,
+        "success_goal_in_air": 0.7613168724279835,
+        "success_goal_on_table": 0.9333333333333333,
+        "mean_final_goal_dist_m": 0.03600286111213825,
+        "mean_steps_to_success": 18.986376021798364,
+        "outcomes": {
+          "grasp_transport_success": 367,
+          "held_not_at_goal": 46,
+          "trivial_success": 12,
+          "never_grasped": 23,
+          "success_without_grasp": 2
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.9977777777777778,
+        "grasp_transport_success": 0.997716894977169,
+        "ci95": [
+          0.9863013698630136,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          0.9931506849315068,
+          1.0
+        ],
+        "grasp_rate": 0.997716894977169,
+        "success_goal_in_air": 0.9958847736625515,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.006376642055768283,
+        "mean_steps_to_success": 19.359267734553775,
+        "outcomes": {
+          "grasp_transport_success": 437,
+          "trivial_success": 12,
+          "never_grasped": 1
+        }
+      }
+    },
+    "edge_60mm|original": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.013333333333333334,
+        "grasp_transport_success": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.0,
+        "success_goal_on_table": 0.0,
+        "mean_final_goal_dist_m": 0.23611099948093597,
+        "mean_steps_to_success": null,
+        "outcomes": {
+          "held_not_at_goal": 146,
+          "trivial_lost": 2,
+          "trivial_success": 2
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0055369912363761875,
+        "mean_steps_to_success": 23.034246575342465,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.8088888888888889,
+        "grasp_transport_success": 0.8036529680365296,
+        "ci95": [
+          0.6301369863013698,
+          0.9315068493150684
+        ],
+        "per_train_seed": [
+          0.8767123287671232,
+          0.6164383561643836,
+          0.9178082191780822
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.6583333333333333,
+        "success_goal_on_table": 0.9797979797979798,
+        "mean_final_goal_dist_m": 0.03216262986707667,
+        "mean_steps_to_success": 19.826704545454547,
+        "outcomes": {
+          "grasp_transport_success": 352,
+          "held_not_at_goal": 85,
+          "trivial_success": 12,
+          "dropped": 1
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.00657578779190975,
+        "mean_steps_to_success": 19.264840182648403,
+        "outcomes": {
+          "grasp_transport_success": 438,
+          "trivial_success": 12
+        }
+      }
+    },
+    "edge_70mm|original": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.013333333333333334,
+        "grasp_transport_success": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.0,
+        "success_goal_on_table": 0.0,
+        "mean_final_goal_dist_m": 0.23463727221797176,
+        "mean_steps_to_success": null,
+        "outcomes": {
+          "held_not_at_goal": 146,
+          "trivial_lost": 2,
+          "trivial_success": 2
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.9866666666666667,
+        "grasp_transport_success": 0.9863013698630136,
+        "ci95": [
+          0.9657534246575342,
+          1.0
+        ],
+        "per_train_seed": [
+          0.9863013698630136
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 0.9710144927536232,
+        "mean_final_goal_dist_m": 0.009131102630937372,
+        "mean_steps_to_success": 20.5625,
+        "outcomes": {
+          "grasp_transport_success": 144,
+          "held_not_at_goal": 2,
+          "trivial_success": 4
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.4955555555555556,
+        "grasp_transport_success": 0.4908675799086758,
+        "ci95": [
+          0.4177511415525114,
+          0.5639269406392694
+        ],
+        "per_train_seed": [
+          0.5068493150684932,
+          0.4794520547945205,
+          0.4863013698630137
+        ],
+        "grasp_rate": 0.997716894977169,
+        "success_goal_in_air": 0.18181818181818182,
+        "success_goal_on_table": 0.8357487922705314,
+        "mean_final_goal_dist_m": 0.07340784585677577,
+        "mean_steps_to_success": 26.269767441860466,
+        "outcomes": {
+          "held_not_at_goal": 221,
+          "grasp_transport_success": 215,
+          "trivial_success": 8,
+          "trivial_lost": 4,
+          "never_grasped": 1,
+          "dropped": 1
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.9977777777777778,
+        "grasp_transport_success": 0.997716894977169,
+        "ci95": [
+          0.9863013698630136,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          1.0,
+          0.9931506849315068
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 0.9951690821256038,
+        "mean_final_goal_dist_m": 0.01097013733056634,
+        "mean_steps_to_success": 20.070938215102974,
+        "outcomes": {
+          "grasp_transport_success": 437,
+          "trivial_success": 12,
+          "held_not_at_goal": 1
+        }
+      }
+    },
+    "edge_80mm|original": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.013333333333333334,
+        "grasp_transport_success": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.0,
+        "success_goal_on_table": 0.0,
+        "mean_final_goal_dist_m": 0.23320336432510697,
+        "mean_steps_to_success": null,
+        "outcomes": {
+          "held_not_at_goal": 146,
+          "trivial_lost": 2,
+          "trivial_success": 2
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.9866666666666667,
+        "grasp_transport_success": 0.9863013698630136,
+        "ci95": [
+          0.9657534246575342,
+          1.0
+        ],
+        "per_train_seed": [
+          0.9863013698630136
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 0.9710144927536232,
+        "mean_final_goal_dist_m": 0.009424705838124249,
+        "mean_steps_to_success": 18.541666666666668,
+        "outcomes": {
+          "grasp_transport_success": 144,
+          "trivial_success": 4,
+          "held_not_at_goal": 2
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.09111111111111111,
+        "grasp_transport_success": 0.08904109589041095,
+        "ci95": [
+          0.031906392694063944,
+          0.1643835616438356
+        ],
+        "per_train_seed": [
+          0.03424657534246575,
+          0.15753424657534246,
+          0.07534246575342465
+        ],
+        "grasp_rate": 0.7168949771689498,
+        "success_goal_in_air": 0.021645021645021644,
+        "success_goal_on_table": 0.1642512077294686,
+        "mean_final_goal_dist_m": 0.25067253375467924,
+        "mean_steps_to_success": 30.692307692307693,
+        "outcomes": {
+          "held_not_at_goal": 250,
+          "never_grasped": 124,
+          "grasp_transport_success": 39,
+          "trivial_lost": 10,
+          "trivial_success": 2,
+          "dropped": 25
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.7155555555555555,
+        "grasp_transport_success": 0.7191780821917808,
+        "ci95": [
+          0.6506849315068494,
+          0.7876712328767124
+        ],
+        "per_train_seed": [
+          0.6986301369863014,
+          0.7602739726027398,
+          0.6986301369863014
+        ],
+        "grasp_rate": 0.997716894977169,
+        "success_goal_in_air": 0.7489177489177489,
+        "success_goal_on_table": 0.6859903381642513,
+        "mean_final_goal_dist_m": 0.07854060112871197,
+        "mean_steps_to_success": 23.83809523809524,
+        "outcomes": {
+          "grasp_transport_success": 315,
+          "held_not_at_goal": 115,
+          "trivial_lost": 5,
+          "never_grasped": 1,
+          "dropped": 7,
+          "trivial_success": 7
+        }
+      }
+    },
+    "mass_0.2kg|original": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.000669959113363207,
+        "mean_steps_to_success": 19.246575342465754,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.000669959113363207,
+        "mean_steps_to_success": 19.246575342465754,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.9355555555555556,
+        "grasp_transport_success": 0.9337899543378996,
+        "ci95": [
+          0.8767123287671232,
+          0.9863013698630136
+        ],
+        "per_train_seed": [
+          0.9863013698630136,
+          0.8904109589041096,
+          0.9246575342465754
+        ],
+        "grasp_rate": 0.9611872146118722,
+        "success_goal_in_air": 0.9423868312757202,
+        "success_goal_on_table": 0.9230769230769231,
+        "mean_final_goal_dist_m": 0.042393381183553035,
+        "mean_steps_to_success": 18.704156479217605,
+        "outcomes": {
+          "grasp_transport_success": 409,
+          "trivial_success": 11,
+          "held_not_at_goal": 11,
+          "never_grasped": 16,
+          "dropped": 1,
+          "trivial_lost": 1,
+          "success_without_grasp": 1
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.9955555555555555,
+        "grasp_transport_success": 0.9954337899543378,
+        "ci95": [
+          0.9840182648401826,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          0.9931506849315068,
+          0.9931506849315068
+        ],
+        "grasp_rate": 0.9954337899543378,
+        "success_goal_in_air": 0.9917695473251029,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.006280238453886401,
+        "mean_steps_to_success": 19.071100917431192,
+        "outcomes": {
+          "grasp_transport_success": 436,
+          "trivial_success": 12,
+          "never_grasped": 2
+        }
+      }
+    },
+    "mass_8kg|original": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0008510018530820979,
+        "mean_steps_to_success": 23.938356164383563,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0008510018530820979,
+        "mean_steps_to_success": 23.938356164383563,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.9533333333333334,
+        "grasp_transport_success": 0.952054794520548,
+        "ci95": [
+          0.91324200913242,
+          0.9840182648401826
+        ],
+        "per_train_seed": [
+          0.9794520547945206,
+          0.9452054794520548,
+          0.9315068493150684
+        ],
+        "grasp_rate": 0.9863013698630136,
+        "success_goal_in_air": 0.9794238683127572,
+        "success_goal_on_table": 0.9179487179487179,
+        "mean_final_goal_dist_m": 0.018254943424813926,
+        "mean_steps_to_success": 19.3189448441247,
+        "outcomes": {
+          "grasp_transport_success": 417,
+          "trivial_success": 12,
+          "held_not_at_goal": 3,
+          "dropped": 12,
+          "never_grasped": 6
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.004474768212887576,
+        "mean_steps_to_success": 19.050228310502284,
+        "outcomes": {
+          "grasp_transport_success": 438,
+          "trivial_success": 12
+        }
+      }
+    },
+    "goal_wide|original": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 149,
+        "initially_at_goal": 1,
+        "raw_success_all": 0.96,
+        "grasp_transport_success": 0.959731543624161,
+        "ci95": [
+          0.9261744966442953,
+          0.9865771812080537
+        ],
+        "per_train_seed": [
+          0.959731543624161
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.9295774647887324,
+        "success_goal_on_table": 0.9871794871794872,
+        "mean_final_goal_dist_m": 0.027547254235355628,
+        "mean_steps_to_success": 22.37062937062937,
+        "outcomes": {
+          "grasp_transport_success": 143,
+          "dropped": 5,
+          "trivial_success": 1,
+          "held_not_at_goal": 1
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 149,
+        "initially_at_goal": 1,
+        "raw_success_all": 0.96,
+        "grasp_transport_success": 0.959731543624161,
+        "ci95": [
+          0.9261744966442953,
+          0.9865771812080537
+        ],
+        "per_train_seed": [
+          0.959731543624161
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.9295774647887324,
+        "success_goal_on_table": 0.9871794871794872,
+        "mean_final_goal_dist_m": 0.027547254235355628,
+        "mean_steps_to_success": 22.37062937062937,
+        "outcomes": {
+          "grasp_transport_success": 143,
+          "dropped": 5,
+          "trivial_success": 1,
+          "held_not_at_goal": 1
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 447,
+        "initially_at_goal": 3,
+        "raw_success_all": 0.7866666666666666,
+        "grasp_transport_success": 0.785234899328859,
+        "ci95": [
+          0.7114093959731543,
+          0.8590604026845637
+        ],
+        "per_train_seed": [
+          0.7516778523489933,
+          0.8456375838926175,
+          0.7583892617449665
+        ],
+        "grasp_rate": 0.9440715883668904,
+        "success_goal_in_air": 0.7089201877934272,
+        "success_goal_on_table": 0.8547008547008547,
+        "mean_final_goal_dist_m": 0.06816135138309398,
+        "mean_steps_to_success": 20.866096866096868,
+        "outcomes": {
+          "grasp_transport_success": 351,
+          "held_not_at_goal": 50,
+          "never_grasped": 25,
+          "dropped": 21,
+          "trivial_success": 3
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 447,
+        "initially_at_goal": 3,
+        "raw_success_all": 0.9933333333333333,
+        "grasp_transport_success": 0.9932885906040269,
+        "ci95": [
+          0.9753914988814317,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          0.9932885906040269,
+          0.9865771812080537
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 0.9871794871794872,
+        "mean_final_goal_dist_m": 0.014641879253254563,
+        "mean_steps_to_success": 20.707207207207208,
+        "outcomes": {
+          "grasp_transport_success": 444,
+          "trivial_success": 3,
+          "dropped": 3
+        }
+      }
+    },
+    "goal_high|original": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 150,
+        "initially_at_goal": 0,
+        "raw_success_all": 0.8533333333333334,
+        "grasp_transport_success": 0.8533333333333334,
+        "ci95": [
+          0.7933333333333333,
+          0.9066666666666666
+        ],
+        "per_train_seed": [
+          0.8533333333333334
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.8533333333333334,
+        "success_goal_on_table": null,
+        "mean_final_goal_dist_m": 0.08441123377364604,
+        "mean_steps_to_success": 30.7578125,
+        "outcomes": {
+          "grasp_transport_success": 128,
+          "dropped": 21,
+          "held_not_at_goal": 1
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 150,
+        "initially_at_goal": 0,
+        "raw_success_all": 0.8533333333333334,
+        "grasp_transport_success": 0.8533333333333334,
+        "ci95": [
+          0.7933333333333333,
+          0.9066666666666666
+        ],
+        "per_train_seed": [
+          0.8533333333333334
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.8533333333333334,
+        "success_goal_on_table": null,
+        "mean_final_goal_dist_m": 0.08441123377364604,
+        "mean_steps_to_success": 30.7578125,
+        "outcomes": {
+          "grasp_transport_success": 128,
+          "dropped": 21,
+          "held_not_at_goal": 1
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 450,
+        "initially_at_goal": 0,
+        "raw_success_all": 0.4311111111111111,
+        "grasp_transport_success": 0.4311111111111111,
+        "ci95": [
+          0.3022222222222222,
+          0.5622222222222222
+        ],
+        "per_train_seed": [
+          0.4066666666666667,
+          0.32666666666666666,
+          0.56
+        ],
+        "grasp_rate": 0.8088888888888889,
+        "success_goal_in_air": 0.4311111111111111,
+        "success_goal_on_table": null,
+        "mean_final_goal_dist_m": 0.21855199593168487,
+        "mean_steps_to_success": 31.587628865979383,
+        "outcomes": {
+          "grasp_transport_success": 194,
+          "dropped": 50,
+          "never_grasped": 86,
+          "held_not_at_goal": 120
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 450,
+        "initially_at_goal": 0,
+        "raw_success_all": 0.9888888888888889,
+        "grasp_transport_success": 0.9888888888888889,
+        "ci95": [
+          0.9666666666666667,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          0.9733333333333334,
+          0.9933333333333333
+        ],
+        "grasp_rate": 0.9977777777777778,
+        "success_goal_in_air": 0.9888888888888889,
+        "success_goal_on_table": null,
+        "mean_final_goal_dist_m": 0.01941156265517261,
+        "mean_steps_to_success": 29.029213483146066,
+        "outcomes": {
+          "grasp_transport_success": 445,
+          "held_not_at_goal": 4,
+          "never_grasped": 1
+        }
+      }
+    },
+    "reference|245N": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0012798217559820458,
+        "mean_steps_to_success": 23.616438356164384,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0012798217559820458,
+        "mean_steps_to_success": 23.616438356164384,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.7888888888888889,
+        "grasp_transport_success": 0.7831050228310502,
+        "ci95": [
+          0.6986301369863014,
+          0.8698630136986302
+        ],
+        "per_train_seed": [
+          0.8698630136986302,
+          0.7465753424657534,
+          0.7328767123287672
+        ],
+        "grasp_rate": 0.8812785388127854,
+        "success_goal_in_air": 0.720164609053498,
+        "success_goal_on_table": 0.8615384615384616,
+        "mean_final_goal_dist_m": 0.06868866132399715,
+        "mean_steps_to_success": 17.186588921282798,
+        "outcomes": {
+          "grasp_transport_success": 343,
+          "held_not_at_goal": 30,
+          "never_grasped": 52,
+          "trivial_success": 12,
+          "dropped": 13
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 0.997716894977169,
+        "ci95": [
+          0.9908675799086758,
+          1.0
+        ],
+        "per_train_seed": [
+          0.9931506849315068,
+          1.0,
+          1.0
+        ],
+        "grasp_rate": 0.997716894977169,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 0.9948717948717949,
+        "mean_final_goal_dist_m": 0.0063886426891682935,
+        "mean_steps_to_success": 20.31121281464531,
+        "outcomes": {
+          "grasp_transport_success": 437,
+          "trivial_success": 12,
+          "success_without_grasp": 1
+        }
+      }
+    },
+    "edge_30mm|245N": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.98,
+        "grasp_transport_success": 0.9794520547945206,
+        "ci95": [
+          0.952054794520548,
+          1.0
+        ],
+        "per_train_seed": [
+          0.9794520547945206
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.9629629629629629,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.008446485179130525,
+        "mean_steps_to_success": 23.90909090909091,
+        "outcomes": {
+          "grasp_transport_success": 143,
+          "trivial_success": 4,
+          "dropped": 3
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0008909752653724766,
+        "mean_steps_to_success": 25.554794520547944,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.44222222222222224,
+        "grasp_transport_success": 0.4178082191780822,
+        "ci95": [
+          0.2968036529680365,
+          0.547945205479452
+        ],
+        "per_train_seed": [
+          0.547945205479452,
+          0.3835616438356164,
+          0.3219178082191781
+        ],
+        "grasp_rate": 0.5570776255707762,
+        "success_goal_in_air": 0.2674897119341564,
+        "success_goal_on_table": 0.6051282051282051,
+        "mean_final_goal_dist_m": 0.16368162429523395,
+        "mean_steps_to_success": 17.44808743169399,
+        "outcomes": {
+          "never_grasped": 187,
+          "grasp_transport_success": 183,
+          "dropped": 6,
+          "held_not_at_goal": 55,
+          "trivial_lost": 3,
+          "success_without_grasp": 7,
+          "trivial_success": 9
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.82,
+        "grasp_transport_success": 0.815068493150685,
+        "ci95": [
+          0.7328767123287672,
+          0.8972602739726028
+        ],
+        "per_train_seed": [
+          0.7465753424657534,
+          0.8082191780821918,
+          0.8904109589041096
+        ],
+        "grasp_rate": 0.8333333333333334,
+        "success_goal_in_air": 0.7407407407407407,
+        "success_goal_on_table": 0.9076923076923077,
+        "mean_final_goal_dist_m": 0.05470544949868356,
+        "mean_steps_to_success": 21.00560224089636,
+        "outcomes": {
+          "never_grasped": 73,
+          "grasp_transport_success": 357,
+          "trivial_success": 12,
+          "dropped": 2,
+          "held_not_at_goal": 6
+        }
+      }
+    },
+    "edge_40mm|245N": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0008543608287413126,
+        "mean_steps_to_success": 20.36986301369863,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0008543608287413126,
+        "mean_steps_to_success": 20.36986301369863,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.7288888888888889,
+        "grasp_transport_success": 0.7214611872146118,
+        "ci95": [
+          0.636986301369863,
+          0.8082191780821918
+        ],
+        "per_train_seed": [
+          0.7876712328767124,
+          0.6643835616438356,
+          0.7123287671232876
+        ],
+        "grasp_rate": 0.7831050228310502,
+        "success_goal_in_air": 0.5967078189300411,
+        "success_goal_on_table": 0.8769230769230769,
+        "mean_final_goal_dist_m": 0.10471308664632042,
+        "mean_steps_to_success": 16.47151898734177,
+        "outcomes": {
+          "grasp_transport_success": 316,
+          "never_grasped": 95,
+          "dropped": 10,
+          "trivial_success": 12,
+          "held_not_at_goal": 17
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.9911111111111112,
+        "grasp_transport_success": 0.9908675799086758,
+        "ci95": [
+          0.9726027397260274,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          0.9794520547945206,
+          0.9931506849315068
+        ],
+        "grasp_rate": 0.9954337899543378,
+        "success_goal_in_air": 0.9835390946502057,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.008145797229845467,
+        "mean_steps_to_success": 19.72119815668203,
+        "outcomes": {
+          "grasp_transport_success": 434,
+          "trivial_success": 12,
+          "never_grasped": 2,
+          "dropped": 1,
+          "held_not_at_goal": 1
+        }
+      }
+    },
+    "edge_60mm|245N": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.02,
+        "grasp_transport_success": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.0,
+        "success_goal_on_table": 0.0,
+        "mean_final_goal_dist_m": 0.23529595706050946,
+        "mean_steps_to_success": null,
+        "outcomes": {
+          "held_not_at_goal": 146,
+          "trivial_lost": 1,
+          "trivial_success": 3
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.005468406384643553,
+        "mean_steps_to_success": 20.273972602739725,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.45555555555555555,
+        "grasp_transport_success": 0.4452054794520548,
+        "ci95": [
+          0.23972602739726026,
+          0.6416095890410961
+        ],
+        "per_train_seed": [
+          0.6506849315068494,
+          0.22602739726027396,
+          0.4589041095890411
+        ],
+        "grasp_rate": 0.6894977168949772,
+        "success_goal_in_air": 0.3541666666666667,
+        "success_goal_on_table": 0.5555555555555556,
+        "mean_final_goal_dist_m": 0.14045207972663915,
+        "mean_steps_to_success": 19.851282051282052,
+        "outcomes": {
+          "held_not_at_goal": 99,
+          "grasp_transport_success": 195,
+          "trivial_success": 9,
+          "never_grasped": 135,
+          "dropped": 8,
+          "trivial_lost": 3,
+          "success_without_grasp": 1
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.9977777777777778,
+        "grasp_transport_success": 0.9954337899543378,
+        "ci95": [
+          0.9840182648401826,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          0.9931506849315068,
+          0.9931506849315068
+        ],
+        "grasp_rate": 0.997716894977169,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 0.98989898989899,
+        "mean_final_goal_dist_m": 0.010683090320696927,
+        "mean_steps_to_success": 21.004587155963304,
+        "outcomes": {
+          "grasp_transport_success": 436,
+          "trivial_success": 12,
+          "dropped": 1,
+          "success_without_grasp": 1
+        }
+      }
+    },
+    "edge_70mm|245N": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.02,
+        "grasp_transport_success": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.0,
+        "success_goal_on_table": 0.0,
+        "mean_final_goal_dist_m": 0.23364518458527467,
+        "mean_steps_to_success": null,
+        "outcomes": {
+          "held_not_at_goal": 146,
+          "trivial_lost": 1,
+          "trivial_success": 3
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.9866666666666667,
+        "grasp_transport_success": 0.9863013698630136,
+        "ci95": [
+          0.9657534246575342,
+          1.0
+        ],
+        "per_train_seed": [
+          0.9863013698630136
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 0.9710144927536232,
+        "mean_final_goal_dist_m": 0.008862677353800983,
+        "mean_steps_to_success": 19.604166666666668,
+        "outcomes": {
+          "grasp_transport_success": 144,
+          "trivial_success": 4,
+          "held_not_at_goal": 2
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.017777777777777778,
+        "grasp_transport_success": 0.0136986301369863,
+        "ci95": [
+          0.0,
+          0.02968036529680365
+        ],
+        "per_train_seed": [
+          0.0136986301369863,
+          0.0136986301369863,
+          0.0136986301369863
+        ],
+        "grasp_rate": 0.2602739726027397,
+        "success_goal_in_air": 0.004329004329004329,
+        "success_goal_on_table": 0.024154589371980676,
+        "mean_final_goal_dist_m": 0.33756867846091576,
+        "mean_steps_to_success": 19.0,
+        "outcomes": {
+          "never_grasped": 322,
+          "held_not_at_goal": 85,
+          "grasp_transport_success": 6,
+          "trivial_lost": 12,
+          "dropped": 23,
+          "success_without_grasp": 2
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.9977777777777778,
+        "grasp_transport_success": 0.997716894977169,
+        "ci95": [
+          0.9863013698630136,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          1.0,
+          0.9931506849315068
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.9956709956709957,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.01421076849572854,
+        "mean_steps_to_success": 22.020594965675055,
+        "outcomes": {
+          "grasp_transport_success": 437,
+          "trivial_success": 12,
+          "held_not_at_goal": 1
+        }
+      }
+    },
+    "edge_80mm|245N": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.013333333333333334,
+        "grasp_transport_success": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.0,
+        "success_goal_on_table": 0.0,
+        "mean_final_goal_dist_m": 0.23238847769309348,
+        "mean_steps_to_success": null,
+        "outcomes": {
+          "held_not_at_goal": 146,
+          "trivial_lost": 2,
+          "trivial_success": 2
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.9866666666666667,
+        "grasp_transport_success": 0.9863013698630136,
+        "ci95": [
+          0.9657534246575342,
+          1.0
+        ],
+        "per_train_seed": [
+          0.9863013698630136
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 0.9710144927536232,
+        "mean_final_goal_dist_m": 0.009450457860240439,
+        "mean_steps_to_success": 20.61111111111111,
+        "outcomes": {
+          "grasp_transport_success": 144,
+          "trivial_success": 4,
+          "held_not_at_goal": 2
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.008888888888888889,
+        "grasp_transport_success": 0.00684931506849315,
+        "ci95": [
+          0.0,
+          0.0228310502283105
+        ],
+        "per_train_seed": [
+          0.0,
+          0.0136986301369863,
+          0.00684931506849315
+        ],
+        "grasp_rate": 0.2831050228310502,
+        "success_goal_in_air": 0.004329004329004329,
+        "success_goal_on_table": 0.00966183574879227,
+        "mean_final_goal_dist_m": 0.4327368124332568,
+        "mean_steps_to_success": 17.333333333333332,
+        "outcomes": {
+          "never_grasped": 314,
+          "held_not_at_goal": 70,
+          "trivial_lost": 11,
+          "dropped": 51,
+          "trivial_success": 1,
+          "grasp_transport_success": 3
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.62,
+        "grasp_transport_success": 0.6141552511415526,
+        "ci95": [
+          0.5159817351598174,
+          0.7031963470319634
+        ],
+        "per_train_seed": [
+          0.6712328767123288,
+          0.5342465753424658,
+          0.636986301369863
+        ],
+        "grasp_rate": 0.9817351598173516,
+        "success_goal_in_air": 0.7619047619047619,
+        "success_goal_on_table": 0.4492753623188406,
+        "mean_final_goal_dist_m": 0.1028692732793087,
+        "mean_steps_to_success": 26.50557620817844,
+        "outcomes": {
+          "grasp_transport_success": 269,
+          "held_not_at_goal": 156,
+          "trivial_success": 10,
+          "never_grasped": 8,
+          "dropped": 5,
+          "trivial_lost": 2
+        }
+      }
+    },
+    "mass_0.2kg|245N": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0006677208506932385,
+        "mean_steps_to_success": 20.39041095890411,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0006677208506932385,
+        "mean_steps_to_success": 20.39041095890411,
+        "outcomes": {
+          "grasp_transport_success": 146,
+          "trivial_success": 4
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.8444444444444444,
+        "grasp_transport_success": 0.8401826484018264,
+        "ci95": [
+          0.7602739726027398,
+          0.9178082191780822
+        ],
+        "per_train_seed": [
+          0.9178082191780822,
+          0.7876712328767124,
+          0.815068493150685
+        ],
+        "grasp_rate": 0.8949771689497716,
+        "success_goal_in_air": 0.8148148148148148,
+        "success_goal_on_table": 0.8717948717948718,
+        "mean_final_goal_dist_m": 0.10214959098837838,
+        "mean_steps_to_success": 16.921195652173914,
+        "outcomes": {
+          "grasp_transport_success": 368,
+          "held_not_at_goal": 16,
+          "trivial_success": 12,
+          "never_grasped": 46,
+          "dropped": 8
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 1.0,
+        "grasp_transport_success": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 1.0,
+        "mean_final_goal_dist_m": 0.0051158056282071054,
+        "mean_steps_to_success": 19.598173515981735,
+        "outcomes": {
+          "grasp_transport_success": 438,
+          "trivial_success": 12
+        }
+      }
+    },
+    "mass_8kg|245N": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.98,
+        "grasp_transport_success": 0.9794520547945206,
+        "ci95": [
+          0.952054794520548,
+          1.0
+        ],
+        "per_train_seed": [
+          0.9794520547945206
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 0.9538461538461539,
+        "mean_final_goal_dist_m": 0.006029816520217037,
+        "mean_steps_to_success": 25.314685314685313,
+        "outcomes": {
+          "grasp_transport_success": 143,
+          "held_not_at_goal": 1,
+          "trivial_success": 4,
+          "dropped": 2
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 146,
+        "initially_at_goal": 4,
+        "raw_success_all": 0.98,
+        "grasp_transport_success": 0.9794520547945206,
+        "ci95": [
+          0.952054794520548,
+          1.0
+        ],
+        "per_train_seed": [
+          0.9794520547945206
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 0.9538461538461539,
+        "mean_final_goal_dist_m": 0.006029816520217037,
+        "mean_steps_to_success": 25.314685314685313,
+        "outcomes": {
+          "grasp_transport_success": 143,
+          "held_not_at_goal": 1,
+          "trivial_success": 4,
+          "dropped": 2
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.6955555555555556,
+        "grasp_transport_success": 0.6712328767123288,
+        "ci95": [
+          0.5616438356164384,
+          0.776255707762557
+        ],
+        "per_train_seed": [
+          0.7671232876712328,
+          0.5753424657534246,
+          0.6712328767123288
+        ],
+        "grasp_rate": 0.8036529680365296,
+        "success_goal_in_air": 0.6872427983539094,
+        "success_goal_on_table": 0.6512820512820513,
+        "mean_final_goal_dist_m": 0.08423222809820154,
+        "mean_steps_to_success": 18.316326530612244,
+        "outcomes": {
+          "grasp_transport_success": 294,
+          "held_not_at_goal": 37,
+          "dropped": 21,
+          "never_grasped": 79,
+          "trivial_success": 12,
+          "success_without_grasp": 7
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 438,
+        "initially_at_goal": 12,
+        "raw_success_all": 0.9044444444444445,
+        "grasp_transport_success": 0.8904109589041096,
+        "ci95": [
+          0.8356164383561644,
+          0.9383561643835616
+        ],
+        "per_train_seed": [
+          0.863013698630137,
+          0.9041095890410958,
+          0.9041095890410958
+        ],
+        "grasp_rate": 0.91324200913242,
+        "success_goal_in_air": 1.0,
+        "success_goal_on_table": 0.7538461538461538,
+        "mean_final_goal_dist_m": 0.018021964210098405,
+        "mean_steps_to_success": 21.51025641025641,
+        "outcomes": {
+          "grasp_transport_success": 390,
+          "held_not_at_goal": 1,
+          "never_grasped": 33,
+          "trivial_success": 12,
+          "dropped": 9,
+          "success_without_grasp": 5
+        }
+      }
+    },
+    "goal_wide|245N": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 149,
+        "initially_at_goal": 1,
+        "raw_success_all": 0.9533333333333334,
+        "grasp_transport_success": 0.9530201342281879,
+        "ci95": [
+          0.9194630872483222,
+          0.9865771812080537
+        ],
+        "per_train_seed": [
+          0.9530201342281879
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.9154929577464789,
+        "success_goal_on_table": 0.9871794871794872,
+        "mean_final_goal_dist_m": 0.027174125187119872,
+        "mean_steps_to_success": 25.345070422535212,
+        "outcomes": {
+          "grasp_transport_success": 142,
+          "dropped": 6,
+          "held_not_at_goal": 1,
+          "trivial_success": 1
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 149,
+        "initially_at_goal": 1,
+        "raw_success_all": 0.9533333333333334,
+        "grasp_transport_success": 0.9530201342281879,
+        "ci95": [
+          0.9194630872483222,
+          0.9865771812080537
+        ],
+        "per_train_seed": [
+          0.9530201342281879
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.9154929577464789,
+        "success_goal_on_table": 0.9871794871794872,
+        "mean_final_goal_dist_m": 0.027174125187119872,
+        "mean_steps_to_success": 25.345070422535212,
+        "outcomes": {
+          "grasp_transport_success": 142,
+          "dropped": 6,
+          "held_not_at_goal": 1,
+          "trivial_success": 1
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 447,
+        "initially_at_goal": 3,
+        "raw_success_all": 0.49777777777777776,
+        "grasp_transport_success": 0.49217002237136465,
+        "ci95": [
+          0.4116331096196868,
+          0.5771812080536913
+        ],
+        "per_train_seed": [
+          0.5503355704697986,
+          0.46308724832214765,
+          0.46308724832214765
+        ],
+        "grasp_rate": 0.6599552572706935,
+        "success_goal_in_air": 0.39436619718309857,
+        "success_goal_on_table": 0.5811965811965812,
+        "mean_final_goal_dist_m": 0.17702235212190048,
+        "mean_steps_to_success": 18.486363636363638,
+        "outcomes": {
+          "grasp_transport_success": 220,
+          "held_not_at_goal": 48,
+          "never_grasped": 151,
+          "dropped": 27,
+          "trivial_success": 3,
+          "success_without_grasp": 1
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 447,
+        "initially_at_goal": 3,
+        "raw_success_all": 0.9711111111111111,
+        "grasp_transport_success": 0.970917225950783,
+        "ci95": [
+          0.9463087248322147,
+          0.9910514541387024
+        ],
+        "per_train_seed": [
+          0.959731543624161,
+          0.9731543624161074,
+          0.9798657718120806
+        ],
+        "grasp_rate": 0.9843400447427293,
+        "success_goal_in_air": 0.971830985915493,
+        "success_goal_on_table": 0.9700854700854701,
+        "mean_final_goal_dist_m": 0.01999355310021692,
+        "mean_steps_to_success": 22.39400921658986,
+        "outcomes": {
+          "grasp_transport_success": 434,
+          "never_grasped": 7,
+          "held_not_at_goal": 5,
+          "trivial_success": 3,
+          "dropped": 1
+        }
+      }
+    },
+    "goal_high|245N": {
+      "expert_filtered": {
+        "episodes": 150,
+        "nontrivial_episodes": 150,
+        "initially_at_goal": 0,
+        "raw_success_all": 0.8733333333333333,
+        "grasp_transport_success": 0.8733333333333333,
+        "ci95": [
+          0.82,
+          0.9266666666666666
+        ],
+        "per_train_seed": [
+          0.8733333333333333
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.8733333333333333,
+        "success_goal_on_table": null,
+        "mean_final_goal_dist_m": 0.07631026839086827,
+        "mean_steps_to_success": 33.29007633587786,
+        "outcomes": {
+          "grasp_transport_success": 131,
+          "dropped": 19
+        }
+      },
+      "expert_size_aware": {
+        "episodes": 150,
+        "nontrivial_episodes": 150,
+        "initially_at_goal": 0,
+        "raw_success_all": 0.8733333333333333,
+        "grasp_transport_success": 0.8733333333333333,
+        "ci95": [
+          0.82,
+          0.9266666666666666
+        ],
+        "per_train_seed": [
+          0.8733333333333333
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.8733333333333333,
+        "success_goal_on_table": null,
+        "mean_final_goal_dist_m": 0.07631026839086827,
+        "mean_steps_to_success": 33.29007633587786,
+        "outcomes": {
+          "grasp_transport_success": 131,
+          "dropped": 19
+        }
+      },
+      "clean": {
+        "episodes": 450,
+        "nontrivial_episodes": 450,
+        "initially_at_goal": 0,
+        "raw_success_all": 0.022222222222222223,
+        "grasp_transport_success": 0.022222222222222223,
+        "ci95": [
+          0.0,
+          0.05333333333333334
+        ],
+        "per_train_seed": [
+          0.0,
+          0.02,
+          0.04666666666666667
+        ],
+        "grasp_rate": 0.24,
+        "success_goal_in_air": 0.022222222222222223,
+        "success_goal_on_table": null,
+        "mean_final_goal_dist_m": 0.5141683051876642,
+        "mean_steps_to_success": 29.3,
+        "outcomes": {
+          "dropped": 46,
+          "never_grasped": 342,
+          "held_not_at_goal": 52,
+          "grasp_transport_success": 10
+        }
+      },
+      "v2": {
+        "episodes": 450,
+        "nontrivial_episodes": 450,
+        "initially_at_goal": 0,
+        "raw_success_all": 0.9866666666666667,
+        "grasp_transport_success": 0.9866666666666667,
+        "ci95": [
+          0.9644444444444444,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          0.9733333333333334,
+          0.9866666666666667
+        ],
+        "grasp_rate": 1.0,
+        "success_goal_in_air": 0.9866666666666667,
+        "success_goal_on_table": null,
+        "mean_final_goal_dist_m": 0.019163758619491267,
+        "mean_steps_to_success": 29.78828828828829,
+        "outcomes": {
+          "grasp_transport_success": 444,
+          "held_not_at_goal": 6
+        }
+      }
+    }
+  },
+  "paired": {
+    "reference|original": {
+      "v2 - clean": {
+        "delta": 0.0182648401826484,
+        "ci95": [
+          0.0,
+          0.04337899543378995
+        ],
+        "per_train_seed": [
+          0.0136986301369863,
+          0.00684931506849315,
+          0.03424657534246575
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "edge_30mm|original": {
+      "v2 - clean": {
+        "delta": 0.2602739726027397,
+        "ci95": [
+          0.10730593607305935,
+          0.4269406392694064
+        ],
+        "per_train_seed": [
+          0.1232876712328767,
+          0.2191780821917808,
+          0.4383561643835616
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": -0.1917808219178082,
+        "ci95": [
+          -0.2557077625570776,
+          -0.12557077625570776
+        ],
+        "per_train_seed": [
+          -0.22602739726027396,
+          -0.19863013698630136,
+          -0.1506849315068493
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": -0.21232876712328766,
+        "ci95": [
+          -0.2740296803652968,
+          -0.1506849315068493
+        ],
+        "per_train_seed": [
+          -0.2465753424657534,
+          -0.2191780821917808,
+          -0.17123287671232876
+        ]
+      }
+    },
+    "edge_40mm|original": {
+      "v2 - clean": {
+        "delta": 0.1598173515981735,
+        "ci95": [
+          0.08904109589041095,
+          0.23515981735159816
+        ],
+        "per_train_seed": [
+          0.08904109589041095,
+          0.21232876712328766,
+          0.1780821917808219
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": -0.00228310502283105,
+        "ci95": [
+          -0.0136986301369863,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          -0.00684931506849315,
+          0.0
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": -0.00228310502283105,
+        "ci95": [
+          -0.0136986301369863,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          -0.00684931506849315,
+          0.0
+        ]
+      }
+    },
+    "edge_60mm|original": {
+      "v2 - clean": {
+        "delta": 0.1963470319634703,
+        "ci95": [
+          0.0684931506849315,
+          0.3698630136986301
+        ],
+        "per_train_seed": [
+          0.1232876712328767,
+          0.3835616438356164,
+          0.0821917808219178
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "edge_70mm|original": {
+      "v2 - clean": {
+        "delta": 0.5068493150684932,
+        "ci95": [
+          0.4337899543378995,
+          0.5799086757990868
+        ],
+        "per_train_seed": [
+          0.4931506849315068,
+          0.5205479452054794,
+          0.5068493150684932
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.997716894977169,
+        "ci95": [
+          0.9863013698630136,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          1.0,
+          0.9931506849315068
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": 0.01141552511415525,
+        "ci95": [
+          -0.0045662100456621,
+          0.03424657534246575
+        ],
+        "per_train_seed": [
+          0.0136986301369863,
+          0.0136986301369863,
+          0.00684931506849315
+        ]
+      }
+    },
+    "edge_80mm|original": {
+      "v2 - clean": {
+        "delta": 0.6301369863013698,
+        "ci95": [
+          0.5524543378995435,
+          0.7009703196347034
+        ],
+        "per_train_seed": [
+          0.6643835616438356,
+          0.6027397260273972,
+          0.6232876712328768
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.7191780821917808,
+        "ci95": [
+          0.6506849315068494,
+          0.7876712328767124
+        ],
+        "per_train_seed": [
+          0.6986301369863014,
+          0.7602739726027398,
+          0.6986301369863014
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": -0.2671232876712329,
+        "ci95": [
+          -0.3356164383561644,
+          -0.19863013698630136
+        ],
+        "per_train_seed": [
+          -0.2876712328767123,
+          -0.22602739726027396,
+          -0.2876712328767123
+        ]
+      }
+    },
+    "mass_0.2kg|original": {
+      "v2 - clean": {
+        "delta": 0.06164383561643835,
+        "ci95": [
+          0.0136986301369863,
+          0.11643835616438356
+        ],
+        "per_train_seed": [
+          0.0136986301369863,
+          0.10273972602739725,
+          0.0684931506849315
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": -0.0045662100456621,
+        "ci95": [
+          -0.01598173515981735,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          -0.00684931506849315,
+          -0.00684931506849315
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": -0.0045662100456621,
+        "ci95": [
+          -0.01598173515981735,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          -0.00684931506849315,
+          -0.00684931506849315
+        ]
+      }
+    },
+    "mass_8kg|original": {
+      "v2 - clean": {
+        "delta": 0.04794520547945205,
+        "ci95": [
+          0.01598173515981735,
+          0.0867579908675799
+        ],
+        "per_train_seed": [
+          0.02054794520547945,
+          0.0547945205479452,
+          0.0684931506849315
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "goal_wide|original": {
+      "v2 - clean": {
+        "delta": 0.2080536912751678,
+        "ci95": [
+          0.1342281879194631,
+          0.28187919463087246
+        ],
+        "per_train_seed": [
+          0.2483221476510067,
+          0.1476510067114094,
+          0.22818791946308725
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.03355704697986577,
+        "ci95": [
+          0.0,
+          0.06935123042505593
+        ],
+        "per_train_seed": [
+          0.040268456375838924,
+          0.03355704697986577,
+          0.026845637583892617
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": 0.03355704697986577,
+        "ci95": [
+          0.0,
+          0.06935123042505593
+        ],
+        "per_train_seed": [
+          0.040268456375838924,
+          0.03355704697986577,
+          0.026845637583892617
+        ]
+      }
+    },
+    "goal_high|original": {
+      "v2 - clean": {
+        "delta": 0.5577777777777778,
+        "ci95": [
+          0.4311111111111111,
+          0.6777777777777778
+        ],
+        "per_train_seed": [
+          0.5933333333333334,
+          0.6466666666666666,
+          0.43333333333333335
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.13555555555555557,
+        "ci95": [
+          0.08,
+          0.19333333333333333
+        ],
+        "per_train_seed": [
+          0.14666666666666667,
+          0.12,
+          0.14
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": 0.13555555555555557,
+        "ci95": [
+          0.08,
+          0.19333333333333333
+        ],
+        "per_train_seed": [
+          0.14666666666666667,
+          0.12,
+          0.14
+        ]
+      }
+    },
+    "reference|245N": {
+      "v2 - clean": {
+        "delta": 0.2146118721461187,
+        "ci95": [
+          0.1232876712328767,
+          0.3013698630136986
+        ],
+        "per_train_seed": [
+          0.1232876712328767,
+          0.2534246575342466,
+          0.2671232876712329
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": -0.00228310502283105,
+        "ci95": [
+          -0.0091324200913242,
+          0.0
+        ],
+        "per_train_seed": [
+          -0.00684931506849315,
+          0.0,
+          0.0
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": -0.00228310502283105,
+        "ci95": [
+          -0.0091324200913242,
+          0.0
+        ],
+        "per_train_seed": [
+          -0.00684931506849315,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "edge_30mm|245N": {
+      "v2 - clean": {
+        "delta": 0.3972602739726027,
+        "ci95": [
+          0.21232876712328766,
+          0.5753424657534246
+        ],
+        "per_train_seed": [
+          0.19863013698630136,
+          0.4246575342465753,
+          0.5684931506849316
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": -0.1643835616438356,
+        "ci95": [
+          -0.2465753424657534,
+          -0.0821917808219178
+        ],
+        "per_train_seed": [
+          -0.2328767123287671,
+          -0.17123287671232876,
+          -0.08904109589041095
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": -0.18493150684931506,
+        "ci95": [
+          -0.2671232876712329,
+          -0.10273972602739725
+        ],
+        "per_train_seed": [
+          -0.2534246575342466,
+          -0.1917808219178082,
+          -0.1095890410958904
+        ]
+      }
+    },
+    "edge_40mm|245N": {
+      "v2 - clean": {
+        "delta": 0.2694063926940639,
+        "ci95": [
+          0.19172374429223746,
+          0.3493150684931507
+        ],
+        "per_train_seed": [
+          0.21232876712328766,
+          0.3150684931506849,
+          0.2808219178082192
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": -0.0091324200913242,
+        "ci95": [
+          -0.0273972602739726,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          -0.02054794520547945,
+          -0.00684931506849315
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": -0.0091324200913242,
+        "ci95": [
+          -0.0273972602739726,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          -0.02054794520547945,
+          -0.00684931506849315
+        ]
+      }
+    },
+    "edge_60mm|245N": {
+      "v2 - clean": {
+        "delta": 0.5502283105022832,
+        "ci95": [
+          0.3561643835616438,
+          0.7534246575342466
+        ],
+        "per_train_seed": [
+          0.3493150684931507,
+          0.7671232876712328,
+          0.5342465753424658
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.9954337899543378,
+        "ci95": [
+          0.9840182648401826,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          0.9931506849315068,
+          0.9931506849315068
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": -0.0045662100456621,
+        "ci95": [
+          -0.01598173515981735,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          -0.00684931506849315,
+          -0.00684931506849315
+        ]
+      }
+    },
+    "edge_70mm|245N": {
+      "v2 - clean": {
+        "delta": 0.9840182648401826,
+        "ci95": [
+          0.9657534246575342,
+          0.997716894977169
+        ],
+        "per_train_seed": [
+          0.9863013698630136,
+          0.9863013698630136,
+          0.9794520547945206
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.997716894977169,
+        "ci95": [
+          0.9863013698630136,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          1.0,
+          0.9931506849315068
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": 0.01141552511415525,
+        "ci95": [
+          -0.00684931506849315,
+          0.03424657534246575
+        ],
+        "per_train_seed": [
+          0.0136986301369863,
+          0.0136986301369863,
+          0.00684931506849315
+        ]
+      }
+    },
+    "edge_80mm|245N": {
+      "v2 - clean": {
+        "delta": 0.6073059360730594,
+        "ci95": [
+          0.5068493150684932,
+          0.7009132420091324
+        ],
+        "per_train_seed": [
+          0.6712328767123288,
+          0.5205479452054794,
+          0.6301369863013698
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.6141552511415526,
+        "ci95": [
+          0.5159817351598174,
+          0.7031963470319634
+        ],
+        "per_train_seed": [
+          0.6712328767123288,
+          0.5342465753424658,
+          0.636986301369863
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": -0.3721461187214612,
+        "ci95": [
+          -0.4703196347031963,
+          -0.2808219178082192
+        ],
+        "per_train_seed": [
+          -0.3150684931506849,
+          -0.4520547945205479,
+          -0.3493150684931507
+        ]
+      }
+    },
+    "mass_0.2kg|245N": {
+      "v2 - clean": {
+        "delta": 0.1598173515981735,
+        "ci95": [
+          0.0821917808219178,
+          0.23972602739726026
+        ],
+        "per_train_seed": [
+          0.0821917808219178,
+          0.21232876712328766,
+          0.18493150684931506
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "per_train_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "mass_8kg|245N": {
+      "v2 - clean": {
+        "delta": 0.2191780821917808,
+        "ci95": [
+          0.08904109589041095,
+          0.3470319634703196
+        ],
+        "per_train_seed": [
+          0.0958904109589041,
+          0.3287671232876712,
+          0.2328767123287671
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": -0.08904109589041095,
+        "ci95": [
+          -0.14840182648401826,
+          -0.03424657534246575
+        ],
+        "per_train_seed": [
+          -0.11643835616438356,
+          -0.07534246575342465,
+          -0.07534246575342465
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": -0.08904109589041095,
+        "ci95": [
+          -0.14840182648401826,
+          -0.03424657534246575
+        ],
+        "per_train_seed": [
+          -0.11643835616438356,
+          -0.07534246575342465,
+          -0.07534246575342465
+        ]
+      }
+    },
+    "goal_wide|245N": {
+      "v2 - clean": {
+        "delta": 0.47874720357941836,
+        "ci95": [
+          0.38926174496644295,
+          0.5637583892617449
+        ],
+        "per_train_seed": [
+          0.40939597315436244,
+          0.5100671140939598,
+          0.5167785234899329
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.017897091722595078,
+        "ci95": [
+          -0.020134228187919462,
+          0.05592841163310962
+        ],
+        "per_train_seed": [
+          0.006711409395973154,
+          0.020134228187919462,
+          0.026845637583892617
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": 0.017897091722595078,
+        "ci95": [
+          -0.020134228187919462,
+          0.05592841163310962
+        ],
+        "per_train_seed": [
+          0.006711409395973154,
+          0.020134228187919462,
+          0.026845637583892617
+        ]
+      }
+    },
+    "goal_high|245N": {
+      "v2 - clean": {
+        "delta": 0.9644444444444444,
+        "ci95": [
+          0.9244444444444444,
+          1.0
+        ],
+        "per_train_seed": [
+          1.0,
+          0.9533333333333334,
+          0.94
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.11333333333333333,
+        "ci95": [
+          0.06,
+          0.1688888888888889
+        ],
+        "per_train_seed": [
+          0.12666666666666668,
+          0.1,
+          0.11333333333333333
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": 0.11333333333333333,
+        "ci95": [
+          0.06,
+          0.1688888888888889
+        ],
+        "per_train_seed": [
+          0.12666666666666668,
+          0.1,
+          0.11333333333333333
+        ]
+      }
+    }
+  },
+  "macro_changed_scenes": {
+    "original": {
+      "v2 - clean": {
+        "delta": 0.29209390752034253,
+        "ci95": [
+          0.25685222836886246,
+          0.3304078843944615
+        ],
+        "per_train_seed": [
+          0.26322808236203477,
+          0.3211342315929977,
+          0.291919408605995
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.29859749363534105,
+        "ci95": [
+          0.2862506835694755,
+          0.3115927084361951
+        ],
+        "per_train_seed": [
+          0.2955042069742814,
+          0.3001669169399242,
+          0.3001213569918176
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": -0.03397480469038191,
+        "ci95": [
+          -0.0463355213972922,
+          -0.021205972840956232
+        ],
+        "per_train_seed": [
+          -0.03706809135144154,
+          -0.03240538138579877,
+          -0.03245094133390538
+        ]
+      }
+    },
+    "245N": {
+      "v2 - clean": {
+        "delta": 0.5144895844328898,
+        "ci95": [
+          0.4532930434484473,
+          0.5710741705665717
+        ],
+        "per_train_seed": [
+          0.4450318204570296,
+          0.5575772186639153,
+          0.5408597141777247
+        ]
+      },
+      "v2 - expert_filtered": {
+        "delta": 0.27510880927815745,
+        "ci95": [
+          0.2581574092240439,
+          0.29274473617069613
+        ],
+        "per_train_seed": [
+          0.27281065380909086,
+          0.26448980008785106,
+          0.28802597393753043
+        ]
+      },
+      "v2 - expert_size_aware": {
+        "delta": -0.05746348904756555,
+        "ci95": [
+          -0.0746361511915437,
+          -0.04030860712787846
+        ],
+        "per_train_seed": [
+          -0.059761644516632094,
+          -0.06808249823787196,
+          -0.044546324388192546
+        ]
+      }
+    }
+  },
+  "test_seeds": [
+    700000,
+    700149
+  ]
+}

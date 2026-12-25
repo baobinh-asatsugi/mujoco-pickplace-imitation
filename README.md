@@ -1,3 +1,11 @@
+# Portfolio update: V4 Phase 5
+
+The latest standalone benchmark is in [v4_phase5/README.md](v4_phase5/README.md), with [report](v4_phase5/REPORT.md), [protocol](v4_phase5/PROTOCOL.md), frozen model checkpoints, raw episode results, plots and test logs. V4 evaluates the frozen V2 policy under shifted block sizes, masses and goals. Across nine changed scenes, V2 improves grasp-and-transport success by 29.2 percentage points versus baseline BC but trails the size-aware expert by 3.4 points. Simulation only; not a sim-to-real result. Previous V1 benchmark below is preserved.
+
+![Phase 5 results](v4_phase5/results/scenes.png)
+
+---
+
 # Reliable Pick-and-Place in MuJoCo: an Imitation-Learning Benchmark
 
 A small, fully reproducible benchmark on the Gymnasium-Robotics **FetchPickAndPlace-v4** task (7-DoF Fetch arm, MuJoCo physics). It compares four policies:

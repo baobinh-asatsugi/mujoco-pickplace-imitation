@@ -1,0 +1,21 @@
+CELL reference None {'expert_filtered': (0.98, {'dropped': 1}), 'expert_size_aware': (0.98, {'dropped': 1}), 'clean': (0.98, {'held_not_at_': 1}), 'v2': (1.0, {})}
+CELL reference 245 {'expert_filtered': (1.0, {}), 'expert_size_aware': (1.0, {}), 'clean': (0.85, {'never_graspe': 5, 'held_not_at_': 2, 'dropped': 2}), 'v2': (0.98, {'success_with': 1})}
+CELL edge_30mm None {'expert_filtered': (0.98, {'dropped': 1}), 'expert_size_aware': (1.0, {}), 'clean': (0.67, {'held_not_at_': 16, 'never_graspe': 4}), 'v2': (0.78, {'never_graspe': 12, 'dropped': 1})}
+CELL edge_30mm 245 {'expert_filtered': (0.97, {'dropped': 2}), 'expert_size_aware': (1.0, {}), 'clean': (0.63, {'never_graspe': 17, 'held_not_at_': 4, 'dropped': 1}), 'v2': (0.85, {'never_graspe': 8, 'held_not_at_': 1})}
+CELL edge_40mm None {'expert_filtered': (1.0, {}), 'expert_size_aware': (1.0, {}), 'clean': (0.88, {'held_not_at_': 6, 'never_graspe': 1}), 'v2': (1.0, {})}
+CELL edge_40mm 245 {'expert_filtered': (1.0, {}), 'expert_size_aware': (1.0, {}), 'clean': (0.85, {'never_graspe': 8, 'held_not_at_': 1}), 'v2': (1.0, {})}
+CELL edge_60mm None {'expert_filtered': (0.0, {'held_not_at_': 59}), 'expert_size_aware': (1.0, {}), 'clean': (0.9, {'held_not_at_': 6}), 'v2': (1.0, {})}
+CELL edge_60mm 245 {'expert_filtered': (0.0, {'held_not_at_': 59}), 'expert_size_aware': (1.0, {}), 'clean': (0.64, {'held_not_at_': 17, 'never_graspe': 4}), 'v2': (1.0, {})}
+CELL edge_70mm None {'expert_filtered': (0.0, {'held_not_at_': 60}), 'expert_size_aware': (0.95, {'held_not_at_': 3}), 'clean': (0.48, {'held_not_at_': 31}), 'v2': (1.0, {})}
+CELL edge_70mm 245 {'expert_filtered': (0.0, {'held_not_at_': 60}), 'expert_size_aware': (0.93, {'held_not_at_': 4}), 'clean': (0.03, {'never_graspe': 46, 'held_not_at_': 10, 'dropped': 2}), 'v2': (1.0, {})}
+CELL edge_80mm None {'expert_filtered': (0.0, {'held_not_at_': 60}), 'expert_size_aware': (0.98, {'held_not_at_': 1}), 'clean': (0.03, {'never_graspe': 25, 'held_not_at_': 31, 'success_with': 1, 'dropped': 1}), 'v2': (0.7, {'held_not_at_': 18})}
+CELL edge_80mm 245 {'expert_filtered': (0.0, {'held_not_at_': 60}), 'expert_size_aware': (0.95, {'held_not_at_': 3}), 'clean': (0.0, {'never_graspe': 49, 'held_not_at_': 7, 'dropped': 3, 'success_with': 1}), 'v2': (0.72, {'held_not_at_': 15, 'never_graspe': 1, 'dropped': 1})}
+CELL mass_0.2kg None {'expert_filtered': (1.0, {}), 'expert_size_aware': (1.0, {}), 'clean': (0.97, {'held_not_at_': 2}), 'v2': (1.0, {})}
+CELL mass_0.2kg 245 {'expert_filtered': (1.0, {}), 'expert_size_aware': (1.0, {}), 'clean': (0.95, {'never_graspe': 2, 'dropped': 1}), 'v2': (1.0, {})}
+CELL mass_8kg None {'expert_filtered': (1.0, {}), 'expert_size_aware': (1.0, {}), 'clean': (0.98, {'held_not_at_': 1}), 'v2': (1.0, {})}
+CELL mass_8kg 245 {'expert_filtered': (0.97, {'dropped': 1, 'held_not_at_': 1}), 'expert_size_aware': (0.97, {'dropped': 1, 'held_not_at_': 1}), 'clean': (0.8, {'never_graspe': 7, 'held_not_at_': 3, 'dropped': 2}), 'v2': (0.75, {'never_graspe': 13, 'success_with': 1, 'dropped': 1})}
+CELL goal_wide None {'expert_filtered': (0.95, {'dropped': 3}), 'expert_size_aware': (0.95, {'dropped': 3}), 'clean': (0.73, {'never_graspe': 4, 'held_not_at_': 10, 'dropped': 2}), 'v2': (0.98, {'never_graspe': 1})}
+CELL goal_wide 245 {'expert_filtered': (0.93, {'dropped': 4}), 'expert_size_aware': (0.93, {'dropped': 4}), 'clean': (0.45, {'held_not_at_': 11, 'never_graspe': 18, 'dropped': 4}), 'v2': (0.95, {'never_graspe': 2, 'dropped': 1})}
+CELL goal_high None {'expert_filtered': (0.92, {'dropped': 5}), 'expert_size_aware': (0.92, {'dropped': 5}), 'clean': (0.43, {'held_not_at_': 21, 'dropped': 12, 'never_graspe': 1}), 'v2': (1.0, {})}
+CELL goal_high 245 {'expert_filtered': (0.9, {'dropped': 6}), 'expert_size_aware': (0.9, {'dropped': 6}), 'clean': (0.0, {'never_graspe': 44, 'dropped': 15, 'held_not_at_': 1}), 'v2': (0.98, {'dropped': 1})}
+CELL feasible ['reference', 'edge_30mm', 'edge_40mm', 'edge_60mm', 'edge_70mm', 'edge_80mm', 'mass_0.2kg', 'mass_8kg', 'goal_wide', 'goal_high']

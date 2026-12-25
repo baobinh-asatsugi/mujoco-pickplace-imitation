@@ -1,0 +1,897 @@
+{
+  "rows": [
+    {
+      "scene": "reference",
+      "policy": "expert_filtered",
+      "force": null,
+      "n": 59,
+      "success": 0.9830508474576272,
+      "outcomes": {
+        "grasp_transport_success": 58,
+        "dropped": 1
+      }
+    },
+    {
+      "scene": "reference",
+      "policy": "expert_filtered",
+      "force": 245,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "reference",
+      "policy": "expert_size_aware",
+      "force": null,
+      "n": 59,
+      "success": 0.9830508474576272,
+      "outcomes": {
+        "grasp_transport_success": 58,
+        "dropped": 1
+      }
+    },
+    {
+      "scene": "reference",
+      "policy": "expert_size_aware",
+      "force": 245,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "reference",
+      "policy": "clean",
+      "force": null,
+      "n": 59,
+      "success": 0.9830508474576272,
+      "outcomes": {
+        "grasp_transport_success": 58,
+        "held_not_at_goal": 1
+      }
+    },
+    {
+      "scene": "reference",
+      "policy": "clean",
+      "force": 245,
+      "n": 59,
+      "success": 0.847457627118644,
+      "outcomes": {
+        "grasp_transport_success": 50,
+        "never_grasped": 5,
+        "held_not_at_goal": 2,
+        "dropped": 2
+      }
+    },
+    {
+      "scene": "reference",
+      "policy": "v2",
+      "force": null,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "reference",
+      "policy": "v2",
+      "force": 245,
+      "n": 59,
+      "success": 0.9830508474576272,
+      "outcomes": {
+        "grasp_transport_success": 58,
+        "success_without_grasp": 1
+      }
+    },
+    {
+      "scene": "edge_30mm",
+      "policy": "expert_filtered",
+      "force": null,
+      "n": 60,
+      "success": 0.9833333333333333,
+      "outcomes": {
+        "grasp_transport_success": 59,
+        "dropped": 1
+      }
+    },
+    {
+      "scene": "edge_30mm",
+      "policy": "expert_filtered",
+      "force": 245,
+      "n": 60,
+      "success": 0.9666666666666667,
+      "outcomes": {
+        "grasp_transport_success": 58,
+        "dropped": 2
+      }
+    },
+    {
+      "scene": "edge_30mm",
+      "policy": "expert_size_aware",
+      "force": null,
+      "n": 60,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 60
+      }
+    },
+    {
+      "scene": "edge_30mm",
+      "policy": "expert_size_aware",
+      "force": 245,
+      "n": 60,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 60
+      }
+    },
+    {
+      "scene": "edge_30mm",
+      "policy": "clean",
+      "force": null,
+      "n": 60,
+      "success": 0.6666666666666666,
+      "outcomes": {
+        "grasp_transport_success": 40,
+        "held_not_at_goal": 16,
+        "never_grasped": 4
+      }
+    },
+    {
+      "scene": "edge_30mm",
+      "policy": "clean",
+      "force": 245,
+      "n": 60,
+      "success": 0.6333333333333333,
+      "outcomes": {
+        "grasp_transport_success": 38,
+        "never_grasped": 17,
+        "held_not_at_goal": 4,
+        "dropped": 1
+      }
+    },
+    {
+      "scene": "edge_30mm",
+      "policy": "v2",
+      "force": null,
+      "n": 60,
+      "success": 0.7833333333333333,
+      "outcomes": {
+        "grasp_transport_success": 47,
+        "never_grasped": 12,
+        "dropped": 1
+      }
+    },
+    {
+      "scene": "edge_30mm",
+      "policy": "v2",
+      "force": 245,
+      "n": 60,
+      "success": 0.85,
+      "outcomes": {
+        "grasp_transport_success": 51,
+        "never_grasped": 8,
+        "held_not_at_goal": 1
+      }
+    },
+    {
+      "scene": "edge_40mm",
+      "policy": "expert_filtered",
+      "force": null,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "edge_40mm",
+      "policy": "expert_filtered",
+      "force": 245,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "edge_40mm",
+      "policy": "expert_size_aware",
+      "force": null,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "edge_40mm",
+      "policy": "expert_size_aware",
+      "force": 245,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "edge_40mm",
+      "policy": "clean",
+      "force": null,
+      "n": 59,
+      "success": 0.8813559322033898,
+      "outcomes": {
+        "grasp_transport_success": 52,
+        "held_not_at_goal": 6,
+        "never_grasped": 1
+      }
+    },
+    {
+      "scene": "edge_40mm",
+      "policy": "clean",
+      "force": 245,
+      "n": 59,
+      "success": 0.847457627118644,
+      "outcomes": {
+        "grasp_transport_success": 50,
+        "never_grasped": 8,
+        "held_not_at_goal": 1
+      }
+    },
+    {
+      "scene": "edge_40mm",
+      "policy": "v2",
+      "force": null,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "edge_40mm",
+      "policy": "v2",
+      "force": 245,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "edge_60mm",
+      "policy": "expert_filtered",
+      "force": null,
+      "n": 59,
+      "success": 0.0,
+      "outcomes": {
+        "held_not_at_goal": 59
+      }
+    },
+    {
+      "scene": "edge_60mm",
+      "policy": "expert_filtered",
+      "force": 245,
+      "n": 59,
+      "success": 0.0,
+      "outcomes": {
+        "held_not_at_goal": 59
+      }
+    },
+    {
+      "scene": "edge_60mm",
+      "policy": "expert_size_aware",
+      "force": null,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "edge_60mm",
+      "policy": "expert_size_aware",
+      "force": 245,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "edge_60mm",
+      "policy": "clean",
+      "force": null,
+      "n": 59,
+      "success": 0.8983050847457628,
+      "outcomes": {
+        "grasp_transport_success": 53,
+        "held_not_at_goal": 6
+      }
+    },
+    {
+      "scene": "edge_60mm",
+      "policy": "clean",
+      "force": 245,
+      "n": 59,
+      "success": 0.6440677966101694,
+      "outcomes": {
+        "grasp_transport_success": 38,
+        "held_not_at_goal": 17,
+        "never_grasped": 4
+      }
+    },
+    {
+      "scene": "edge_60mm",
+      "policy": "v2",
+      "force": null,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "edge_60mm",
+      "policy": "v2",
+      "force": 245,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "edge_70mm",
+      "policy": "expert_filtered",
+      "force": null,
+      "n": 60,
+      "success": 0.0,
+      "outcomes": {
+        "held_not_at_goal": 60
+      }
+    },
+    {
+      "scene": "edge_70mm",
+      "policy": "expert_filtered",
+      "force": 245,
+      "n": 60,
+      "success": 0.0,
+      "outcomes": {
+        "held_not_at_goal": 60
+      }
+    },
+    {
+      "scene": "edge_70mm",
+      "policy": "expert_size_aware",
+      "force": null,
+      "n": 60,
+      "success": 0.95,
+      "outcomes": {
+        "grasp_transport_success": 57,
+        "held_not_at_goal": 3
+      }
+    },
+    {
+      "scene": "edge_70mm",
+      "policy": "expert_size_aware",
+      "force": 245,
+      "n": 60,
+      "success": 0.9333333333333333,
+      "outcomes": {
+        "grasp_transport_success": 56,
+        "held_not_at_goal": 4
+      }
+    },
+    {
+      "scene": "edge_70mm",
+      "policy": "clean",
+      "force": null,
+      "n": 60,
+      "success": 0.48333333333333334,
+      "outcomes": {
+        "grasp_transport_success": 29,
+        "held_not_at_goal": 31
+      }
+    },
+    {
+      "scene": "edge_70mm",
+      "policy": "clean",
+      "force": 245,
+      "n": 60,
+      "success": 0.03333333333333333,
+      "outcomes": {
+        "never_grasped": 46,
+        "held_not_at_goal": 10,
+        "dropped": 2,
+        "grasp_transport_success": 2
+      }
+    },
+    {
+      "scene": "edge_70mm",
+      "policy": "v2",
+      "force": null,
+      "n": 60,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 60
+      }
+    },
+    {
+      "scene": "edge_70mm",
+      "policy": "v2",
+      "force": 245,
+      "n": 60,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 60
+      }
+    },
+    {
+      "scene": "edge_80mm",
+      "policy": "expert_filtered",
+      "force": null,
+      "n": 60,
+      "success": 0.0,
+      "outcomes": {
+        "held_not_at_goal": 60
+      }
+    },
+    {
+      "scene": "edge_80mm",
+      "policy": "expert_filtered",
+      "force": 245,
+      "n": 60,
+      "success": 0.0,
+      "outcomes": {
+        "held_not_at_goal": 60
+      }
+    },
+    {
+      "scene": "edge_80mm",
+      "policy": "expert_size_aware",
+      "force": null,
+      "n": 60,
+      "success": 0.9833333333333333,
+      "outcomes": {
+        "grasp_transport_success": 59,
+        "held_not_at_goal": 1
+      }
+    },
+    {
+      "scene": "edge_80mm",
+      "policy": "expert_size_aware",
+      "force": 245,
+      "n": 60,
+      "success": 0.95,
+      "outcomes": {
+        "grasp_transport_success": 57,
+        "held_not_at_goal": 3
+      }
+    },
+    {
+      "scene": "edge_80mm",
+      "policy": "clean",
+      "force": null,
+      "n": 60,
+      "success": 0.03333333333333333,
+      "outcomes": {
+        "never_grasped": 25,
+        "held_not_at_goal": 31,
+        "grasp_transport_success": 2,
+        "success_without_grasp": 1,
+        "dropped": 1
+      }
+    },
+    {
+      "scene": "edge_80mm",
+      "policy": "clean",
+      "force": 245,
+      "n": 60,
+      "success": 0.0,
+      "outcomes": {
+        "never_grasped": 49,
+        "held_not_at_goal": 7,
+        "dropped": 3,
+        "success_without_grasp": 1
+      }
+    },
+    {
+      "scene": "edge_80mm",
+      "policy": "v2",
+      "force": null,
+      "n": 60,
+      "success": 0.7,
+      "outcomes": {
+        "held_not_at_goal": 18,
+        "grasp_transport_success": 42
+      }
+    },
+    {
+      "scene": "edge_80mm",
+      "policy": "v2",
+      "force": 245,
+      "n": 60,
+      "success": 0.7166666666666667,
+      "outcomes": {
+        "held_not_at_goal": 15,
+        "grasp_transport_success": 43,
+        "never_grasped": 1,
+        "dropped": 1
+      }
+    },
+    {
+      "scene": "mass_0.2kg",
+      "policy": "expert_filtered",
+      "force": null,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "mass_0.2kg",
+      "policy": "expert_filtered",
+      "force": 245,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "mass_0.2kg",
+      "policy": "expert_size_aware",
+      "force": null,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "mass_0.2kg",
+      "policy": "expert_size_aware",
+      "force": 245,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "mass_0.2kg",
+      "policy": "clean",
+      "force": null,
+      "n": 59,
+      "success": 0.9661016949152542,
+      "outcomes": {
+        "grasp_transport_success": 57,
+        "held_not_at_goal": 2
+      }
+    },
+    {
+      "scene": "mass_0.2kg",
+      "policy": "clean",
+      "force": 245,
+      "n": 59,
+      "success": 0.9491525423728814,
+      "outcomes": {
+        "grasp_transport_success": 56,
+        "never_grasped": 2,
+        "dropped": 1
+      }
+    },
+    {
+      "scene": "mass_0.2kg",
+      "policy": "v2",
+      "force": null,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "mass_0.2kg",
+      "policy": "v2",
+      "force": 245,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "mass_8kg",
+      "policy": "expert_filtered",
+      "force": null,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "mass_8kg",
+      "policy": "expert_filtered",
+      "force": 245,
+      "n": 59,
+      "success": 0.9661016949152542,
+      "outcomes": {
+        "grasp_transport_success": 57,
+        "dropped": 1,
+        "held_not_at_goal": 1
+      }
+    },
+    {
+      "scene": "mass_8kg",
+      "policy": "expert_size_aware",
+      "force": null,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "mass_8kg",
+      "policy": "expert_size_aware",
+      "force": 245,
+      "n": 59,
+      "success": 0.9661016949152542,
+      "outcomes": {
+        "grasp_transport_success": 57,
+        "dropped": 1,
+        "held_not_at_goal": 1
+      }
+    },
+    {
+      "scene": "mass_8kg",
+      "policy": "clean",
+      "force": null,
+      "n": 59,
+      "success": 0.9830508474576272,
+      "outcomes": {
+        "grasp_transport_success": 58,
+        "held_not_at_goal": 1
+      }
+    },
+    {
+      "scene": "mass_8kg",
+      "policy": "clean",
+      "force": 245,
+      "n": 59,
+      "success": 0.7966101694915254,
+      "outcomes": {
+        "grasp_transport_success": 47,
+        "never_grasped": 7,
+        "held_not_at_goal": 3,
+        "dropped": 2
+      }
+    },
+    {
+      "scene": "mass_8kg",
+      "policy": "v2",
+      "force": null,
+      "n": 59,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 59
+      }
+    },
+    {
+      "scene": "mass_8kg",
+      "policy": "v2",
+      "force": 245,
+      "n": 59,
+      "success": 0.7457627118644068,
+      "outcomes": {
+        "grasp_transport_success": 44,
+        "never_grasped": 13,
+        "success_without_grasp": 1,
+        "dropped": 1
+      }
+    },
+    {
+      "scene": "goal_wide",
+      "policy": "expert_filtered",
+      "force": null,
+      "n": 60,
+      "success": 0.95,
+      "outcomes": {
+        "grasp_transport_success": 57,
+        "dropped": 3
+      }
+    },
+    {
+      "scene": "goal_wide",
+      "policy": "expert_filtered",
+      "force": 245,
+      "n": 60,
+      "success": 0.9333333333333333,
+      "outcomes": {
+        "grasp_transport_success": 56,
+        "dropped": 4
+      }
+    },
+    {
+      "scene": "goal_wide",
+      "policy": "expert_size_aware",
+      "force": null,
+      "n": 60,
+      "success": 0.95,
+      "outcomes": {
+        "grasp_transport_success": 57,
+        "dropped": 3
+      }
+    },
+    {
+      "scene": "goal_wide",
+      "policy": "expert_size_aware",
+      "force": 245,
+      "n": 60,
+      "success": 0.9333333333333333,
+      "outcomes": {
+        "grasp_transport_success": 56,
+        "dropped": 4
+      }
+    },
+    {
+      "scene": "goal_wide",
+      "policy": "clean",
+      "force": null,
+      "n": 60,
+      "success": 0.7333333333333333,
+      "outcomes": {
+        "grasp_transport_success": 44,
+        "never_grasped": 4,
+        "held_not_at_goal": 10,
+        "dropped": 2
+      }
+    },
+    {
+      "scene": "goal_wide",
+      "policy": "clean",
+      "force": 245,
+      "n": 60,
+      "success": 0.45,
+      "outcomes": {
+        "held_not_at_goal": 11,
+        "grasp_transport_success": 27,
+        "never_grasped": 18,
+        "dropped": 4
+      }
+    },
+    {
+      "scene": "goal_wide",
+      "policy": "v2",
+      "force": null,
+      "n": 60,
+      "success": 0.9833333333333333,
+      "outcomes": {
+        "grasp_transport_success": 59,
+        "never_grasped": 1
+      }
+    },
+    {
+      "scene": "goal_wide",
+      "policy": "v2",
+      "force": 245,
+      "n": 60,
+      "success": 0.95,
+      "outcomes": {
+        "grasp_transport_success": 57,
+        "never_grasped": 2,
+        "dropped": 1
+      }
+    },
+    {
+      "scene": "goal_high",
+      "policy": "expert_filtered",
+      "force": null,
+      "n": 60,
+      "success": 0.9166666666666666,
+      "outcomes": {
+        "grasp_transport_success": 55,
+        "dropped": 5
+      }
+    },
+    {
+      "scene": "goal_high",
+      "policy": "expert_filtered",
+      "force": 245,
+      "n": 60,
+      "success": 0.9,
+      "outcomes": {
+        "grasp_transport_success": 54,
+        "dropped": 6
+      }
+    },
+    {
+      "scene": "goal_high",
+      "policy": "expert_size_aware",
+      "force": null,
+      "n": 60,
+      "success": 0.9166666666666666,
+      "outcomes": {
+        "grasp_transport_success": 55,
+        "dropped": 5
+      }
+    },
+    {
+      "scene": "goal_high",
+      "policy": "expert_size_aware",
+      "force": 245,
+      "n": 60,
+      "success": 0.9,
+      "outcomes": {
+        "grasp_transport_success": 54,
+        "dropped": 6
+      }
+    },
+    {
+      "scene": "goal_high",
+      "policy": "clean",
+      "force": null,
+      "n": 60,
+      "success": 0.43333333333333335,
+      "outcomes": {
+        "held_not_at_goal": 21,
+        "grasp_transport_success": 26,
+        "dropped": 12,
+        "never_grasped": 1
+      }
+    },
+    {
+      "scene": "goal_high",
+      "policy": "clean",
+      "force": 245,
+      "n": 60,
+      "success": 0.0,
+      "outcomes": {
+        "never_grasped": 44,
+        "dropped": 15,
+        "held_not_at_goal": 1
+      }
+    },
+    {
+      "scene": "goal_high",
+      "policy": "v2",
+      "force": null,
+      "n": 60,
+      "success": 1.0,
+      "outcomes": {
+        "grasp_transport_success": 60
+      }
+    },
+    {
+      "scene": "goal_high",
+      "policy": "v2",
+      "force": 245,
+      "n": 60,
+      "success": 0.9833333333333333,
+      "outcomes": {
+        "grasp_transport_success": 59,
+        "dropped": 1
+      }
+    }
+  ],
+  "feasible": [
+    "reference",
+    "edge_30mm",
+    "edge_40mm",
+    "edge_60mm",
+    "edge_70mm",
+    "edge_80mm",
+    "mass_0.2kg",
+    "mass_8kg",
+    "goal_wide",
+    "goal_high"
+  ]
+}

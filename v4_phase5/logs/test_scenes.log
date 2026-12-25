@@ -1,0 +1,150 @@
+/home/user/vindynamics_pickplace/.venv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/user/vindynamics_pickplace/.venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+CELL reference|originalexpert_filtered GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL reference|originalexpert_size_aware GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL reference|originalclean           GT 0.982 [0.957 1.   ] seeds [0.986 0.993 0.966] raw 0.984 air 0.98 tab 0.98 {'grasp_transport_success': 430, 'trivial_success': 12, 'held_not_at_goal': 2, 'never_grasped': 3, 'dropped': 2, 'success_without_grasp': 1}
+CELL reference|originalv2              GT 1.000 [1. 1.] seeds [1. 1. 1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 438, 'trivial_success': 12}
+CELL    delta v2 - clean: +0.018 [0.    0.043] seeds [0.014 0.007 0.034]
+CELL    delta v2 - expert_filtered: +0.000 [0. 0.] seeds [0. 0. 0.]
+CELL    delta v2 - expert_size_aware: +0.000 [0. 0.] seeds [0. 0. 0.]
+CELL edge_30mm|originalexpert_filtered GT 0.979 [0.952 1.   ] seeds [0.979] raw 0.980 air 0.96 tab 1.00 {'grasp_transport_success': 143, 'dropped': 2, 'trivial_success': 4, 'held_not_at_goal': 1}
+CELL edge_30mm|originalexpert_size_aware GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL edge_30mm|originalclean           GT 0.527 [0.388 0.651] seeds [0.63  0.562 0.39 ] raw 0.544 air 0.33 tab 0.78 {'held_not_at_goal': 143, 'grasp_transport_success': 231, 'never_grasped': 58, 'trivial_success': 12, 'dropped': 4, 'success_without_grasp': 2}
+CELL edge_30mm|originalv2              GT 0.788 [0.726 0.849] seeds [0.753 0.781 0.829] raw 0.793 air 0.69 tab 0.91 {'grasp_transport_success': 345, 'never_grasped': 86, 'success_without_grasp': 1, 'trivial_lost': 1, 'trivial_success': 11, 'dropped': 3, 'held_not_at_goal': 3}
+CELL    delta v2 - clean: +0.260 [0.107 0.427] seeds [0.123 0.219 0.438]
+CELL    delta v2 - expert_filtered: -0.192 [-0.256 -0.126] seeds [-0.226 -0.199 -0.151]
+CELL    delta v2 - expert_size_aware: -0.212 [-0.274 -0.151] seeds [-0.247 -0.219 -0.171]
+CELL edge_40mm|originalexpert_filtered GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL edge_40mm|originalexpert_size_aware GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL edge_40mm|originalclean           GT 0.838 [0.76  0.911] seeds [0.911 0.781 0.822] raw 0.847 air 0.76 tab 0.93 {'grasp_transport_success': 367, 'held_not_at_goal': 46, 'trivial_success': 12, 'never_grasped': 23, 'success_without_grasp': 2}
+CELL edge_40mm|originalv2              GT 0.998 [0.986 1.   ] seeds [1.    0.993 1.   ] raw 0.998 air 1.00 tab 1.00 {'grasp_transport_success': 437, 'trivial_success': 12, 'never_grasped': 1}
+CELL    delta v2 - clean: +0.160 [0.089 0.235] seeds [0.089 0.212 0.178]
+CELL    delta v2 - expert_filtered: -0.002 [-0.014  0.   ] seeds [ 0.    -0.007  0.   ]
+CELL    delta v2 - expert_size_aware: -0.002 [-0.014  0.   ] seeds [ 0.    -0.007  0.   ]
+CELL edge_60mm|originalexpert_filtered GT 0.000 [0. 0.] seeds [0.] raw 0.013 air 0.00 tab 0.00 {'held_not_at_goal': 146, 'trivial_lost': 2, 'trivial_success': 2}
+CELL edge_60mm|originalexpert_size_aware GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL edge_60mm|originalclean           GT 0.804 [0.63  0.932] seeds [0.877 0.616 0.918] raw 0.809 air 0.66 tab 0.98 {'grasp_transport_success': 352, 'held_not_at_goal': 85, 'trivial_success': 12, 'dropped': 1}
+CELL edge_60mm|originalv2              GT 1.000 [1. 1.] seeds [1. 1. 1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 438, 'trivial_success': 12}
+CELL    delta v2 - clean: +0.196 [0.068 0.37 ] seeds [0.123 0.384 0.082]
+CELL    delta v2 - expert_filtered: +1.000 [1. 1.] seeds [1. 1. 1.]
+CELL    delta v2 - expert_size_aware: +0.000 [0. 0.] seeds [0. 0. 0.]
+CELL edge_70mm|originalexpert_filtered GT 0.000 [0. 0.] seeds [0.] raw 0.013 air 0.00 tab 0.00 {'held_not_at_goal': 146, 'trivial_lost': 2, 'trivial_success': 2}
+CELL edge_70mm|originalexpert_size_aware GT 0.986 [0.966 1.   ] seeds [0.986] raw 0.987 air 1.00 tab 0.97 {'grasp_transport_success': 144, 'held_not_at_goal': 2, 'trivial_success': 4}
+CELL edge_70mm|originalclean           GT 0.491 [0.418 0.564] seeds [0.507 0.479 0.486] raw 0.496 air 0.18 tab 0.84 {'held_not_at_goal': 221, 'grasp_transport_success': 215, 'trivial_success': 8, 'trivial_lost': 4, 'never_grasped': 1, 'dropped': 1}
+CELL edge_70mm|originalv2              GT 0.998 [0.986 1.   ] seeds [1.    1.    0.993] raw 0.998 air 1.00 tab 1.00 {'grasp_transport_success': 437, 'trivial_success': 12, 'held_not_at_goal': 1}
+CELL    delta v2 - clean: +0.507 [0.434 0.58 ] seeds [0.493 0.521 0.507]
+CELL    delta v2 - expert_filtered: +0.998 [0.986 1.   ] seeds [1.    1.    0.993]
+CELL    delta v2 - expert_size_aware: +0.011 [-0.005  0.034] seeds [0.014 0.014 0.007]
+CELL edge_80mm|originalexpert_filtered GT 0.000 [0. 0.] seeds [0.] raw 0.013 air 0.00 tab 0.00 {'held_not_at_goal': 146, 'trivial_lost': 2, 'trivial_success': 2}
+CELL edge_80mm|originalexpert_size_aware GT 0.986 [0.966 1.   ] seeds [0.986] raw 0.987 air 1.00 tab 0.97 {'grasp_transport_success': 144, 'trivial_success': 4, 'held_not_at_goal': 2}
+CELL edge_80mm|originalclean           GT 0.089 [0.032 0.164] seeds [0.034 0.158 0.075] raw 0.091 air 0.02 tab 0.16 {'held_not_at_goal': 250, 'never_grasped': 124, 'grasp_transport_success': 39, 'trivial_lost': 10, 'trivial_success': 2, 'dropped': 25}
+CELL edge_80mm|originalv2              GT 0.719 [0.651 0.788] seeds [0.699 0.76  0.699] raw 0.716 air 0.75 tab 0.69 {'grasp_transport_success': 315, 'held_not_at_goal': 115, 'trivial_lost': 5, 'never_grasped': 1, 'dropped': 7, 'trivial_success': 7}
+CELL    delta v2 - clean: +0.630 [0.552 0.701] seeds [0.664 0.603 0.623]
+CELL    delta v2 - expert_filtered: +0.719 [0.651 0.788] seeds [0.699 0.76  0.699]
+CELL    delta v2 - expert_size_aware: -0.267 [-0.336 -0.199] seeds [-0.288 -0.226 -0.288]
+CELL mass_0.2kg|originalexpert_filtered GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL mass_0.2kg|originalexpert_size_aware GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL mass_0.2kg|originalclean           GT 0.934 [0.877 0.986] seeds [0.986 0.89  0.925] raw 0.936 air 0.94 tab 0.92 {'grasp_transport_success': 409, 'trivial_success': 11, 'held_not_at_goal': 11, 'never_grasped': 16, 'dropped': 1, 'trivial_lost': 1, 'success_without_grasp': 1}
+CELL mass_0.2kg|originalv2              GT 0.995 [0.984 1.   ] seeds [1.    0.993 0.993] raw 0.996 air 0.99 tab 1.00 {'grasp_transport_success': 436, 'trivial_success': 12, 'never_grasped': 2}
+CELL    delta v2 - clean: +0.062 [0.014 0.116] seeds [0.014 0.103 0.068]
+CELL    delta v2 - expert_filtered: -0.005 [-0.016  0.   ] seeds [ 0.    -0.007 -0.007]
+CELL    delta v2 - expert_size_aware: -0.005 [-0.016  0.   ] seeds [ 0.    -0.007 -0.007]
+CELL mass_8kg|originalexpert_filtered GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL mass_8kg|originalexpert_size_aware GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL mass_8kg|originalclean           GT 0.952 [0.913 0.984] seeds [0.979 0.945 0.932] raw 0.953 air 0.98 tab 0.92 {'grasp_transport_success': 417, 'trivial_success': 12, 'held_not_at_goal': 3, 'dropped': 12, 'never_grasped': 6}
+CELL mass_8kg|originalv2              GT 1.000 [1. 1.] seeds [1. 1. 1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 438, 'trivial_success': 12}
+CELL    delta v2 - clean: +0.048 [0.016 0.087] seeds [0.021 0.055 0.068]
+CELL    delta v2 - expert_filtered: +0.000 [0. 0.] seeds [0. 0. 0.]
+CELL    delta v2 - expert_size_aware: +0.000 [0. 0.] seeds [0. 0. 0.]
+CELL goal_wide|originalexpert_filtered GT 0.960 [0.926 0.987] seeds [0.96] raw 0.960 air 0.93 tab 0.99 {'grasp_transport_success': 143, 'dropped': 5, 'trivial_success': 1, 'held_not_at_goal': 1}
+CELL goal_wide|originalexpert_size_aware GT 0.960 [0.926 0.987] seeds [0.96] raw 0.960 air 0.93 tab 0.99 {'grasp_transport_success': 143, 'dropped': 5, 'trivial_success': 1, 'held_not_at_goal': 1}
+CELL goal_wide|originalclean           GT 0.785 [0.711 0.859] seeds [0.752 0.846 0.758] raw 0.787 air 0.71 tab 0.85 {'grasp_transport_success': 351, 'held_not_at_goal': 50, 'never_grasped': 25, 'dropped': 21, 'trivial_success': 3}
+CELL goal_wide|originalv2              GT 0.993 [0.975 1.   ] seeds [1.    0.993 0.987] raw 0.993 air 1.00 tab 0.99 {'grasp_transport_success': 444, 'trivial_success': 3, 'dropped': 3}
+CELL    delta v2 - clean: +0.208 [0.134 0.282] seeds [0.248 0.148 0.228]
+CELL    delta v2 - expert_filtered: +0.034 [0.    0.069] seeds [0.04  0.034 0.027]
+CELL    delta v2 - expert_size_aware: +0.034 [0.    0.069] seeds [0.04  0.034 0.027]
+CELL goal_high|originalexpert_filtered GT 0.853 [0.793 0.907] seeds [0.853] raw 0.853 air 0.85 tab nan {'grasp_transport_success': 128, 'dropped': 21, 'held_not_at_goal': 1}
+CELL goal_high|originalexpert_size_aware GT 0.853 [0.793 0.907] seeds [0.853] raw 0.853 air 0.85 tab nan {'grasp_transport_success': 128, 'dropped': 21, 'held_not_at_goal': 1}
+CELL goal_high|originalclean           GT 0.431 [0.302 0.562] seeds [0.407 0.327 0.56 ] raw 0.431 air 0.43 tab nan {'grasp_transport_success': 194, 'dropped': 50, 'never_grasped': 86, 'held_not_at_goal': 120}
+CELL goal_high|originalv2              GT 0.989 [0.967 1.   ] seeds [1.    0.973 0.993] raw 0.989 air 0.99 tab nan {'grasp_transport_success': 445, 'held_not_at_goal': 4, 'never_grasped': 1}
+CELL    delta v2 - clean: +0.558 [0.431 0.678] seeds [0.593 0.647 0.433]
+CELL    delta v2 - expert_filtered: +0.136 [0.08  0.193] seeds [0.147 0.12  0.14 ]
+CELL    delta v2 - expert_size_aware: +0.136 [0.08  0.193] seeds [0.147 0.12  0.14 ]
+CELL reference|245Nexpert_filtered GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL reference|245Nexpert_size_aware GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL reference|245Nclean           GT 0.783 [0.699 0.87 ] seeds [0.87  0.747 0.733] raw 0.789 air 0.72 tab 0.86 {'grasp_transport_success': 343, 'held_not_at_goal': 30, 'never_grasped': 52, 'trivial_success': 12, 'dropped': 13}
+CELL reference|245Nv2              GT 0.998 [0.991 1.   ] seeds [0.993 1.    1.   ] raw 1.000 air 1.00 tab 0.99 {'grasp_transport_success': 437, 'trivial_success': 12, 'success_without_grasp': 1}
+CELL    delta v2 - clean: +0.215 [0.123 0.301] seeds [0.123 0.253 0.267]
+CELL    delta v2 - expert_filtered: -0.002 [-0.009  0.   ] seeds [-0.007  0.     0.   ]
+CELL    delta v2 - expert_size_aware: -0.002 [-0.009  0.   ] seeds [-0.007  0.     0.   ]
+CELL edge_30mm|245Nexpert_filtered GT 0.979 [0.952 1.   ] seeds [0.979] raw 0.980 air 0.96 tab 1.00 {'grasp_transport_success': 143, 'trivial_success': 4, 'dropped': 3}
+CELL edge_30mm|245Nexpert_size_aware GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL edge_30mm|245Nclean           GT 0.418 [0.297 0.548] seeds [0.548 0.384 0.322] raw 0.442 air 0.27 tab 0.61 {'never_grasped': 187, 'grasp_transport_success': 183, 'dropped': 6, 'held_not_at_goal': 55, 'trivial_lost': 3, 'success_without_grasp': 7, 'trivial_success': 9}
+CELL edge_30mm|245Nv2              GT 0.815 [0.733 0.897] seeds [0.747 0.808 0.89 ] raw 0.820 air 0.74 tab 0.91 {'never_grasped': 73, 'grasp_transport_success': 357, 'trivial_success': 12, 'dropped': 2, 'held_not_at_goal': 6}
+CELL    delta v2 - clean: +0.397 [0.212 0.575] seeds [0.199 0.425 0.568]
+CELL    delta v2 - expert_filtered: -0.164 [-0.247 -0.082] seeds [-0.233 -0.171 -0.089]
+CELL    delta v2 - expert_size_aware: -0.185 [-0.267 -0.103] seeds [-0.253 -0.192 -0.11 ]
+CELL edge_40mm|245Nexpert_filtered GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL edge_40mm|245Nexpert_size_aware GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL edge_40mm|245Nclean           GT 0.721 [0.637 0.808] seeds [0.788 0.664 0.712] raw 0.729 air 0.60 tab 0.88 {'grasp_transport_success': 316, 'never_grasped': 95, 'dropped': 10, 'trivial_success': 12, 'held_not_at_goal': 17}
+CELL edge_40mm|245Nv2              GT 0.991 [0.973 1.   ] seeds [1.    0.979 0.993] raw 0.991 air 0.98 tab 1.00 {'grasp_transport_success': 434, 'trivial_success': 12, 'never_grasped': 2, 'dropped': 1, 'held_not_at_goal': 1}
+CELL    delta v2 - clean: +0.269 [0.192 0.349] seeds [0.212 0.315 0.281]
+CELL    delta v2 - expert_filtered: -0.009 [-0.027  0.   ] seeds [ 0.    -0.021 -0.007]
+CELL    delta v2 - expert_size_aware: -0.009 [-0.027  0.   ] seeds [ 0.    -0.021 -0.007]
+CELL edge_60mm|245Nexpert_filtered GT 0.000 [0. 0.] seeds [0.] raw 0.020 air 0.00 tab 0.00 {'held_not_at_goal': 146, 'trivial_lost': 1, 'trivial_success': 3}
+CELL edge_60mm|245Nexpert_size_aware GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL edge_60mm|245Nclean           GT 0.445 [0.24  0.642] seeds [0.651 0.226 0.459] raw 0.456 air 0.35 tab 0.56 {'held_not_at_goal': 99, 'grasp_transport_success': 195, 'trivial_success': 9, 'never_grasped': 135, 'dropped': 8, 'trivial_lost': 3, 'success_without_grasp': 1}
+CELL edge_60mm|245Nv2              GT 0.995 [0.984 1.   ] seeds [1.    0.993 0.993] raw 0.998 air 1.00 tab 0.99 {'grasp_transport_success': 436, 'trivial_success': 12, 'dropped': 1, 'success_without_grasp': 1}
+CELL    delta v2 - clean: +0.550 [0.356 0.753] seeds [0.349 0.767 0.534]
+CELL    delta v2 - expert_filtered: +0.995 [0.984 1.   ] seeds [1.    0.993 0.993]
+CELL    delta v2 - expert_size_aware: -0.005 [-0.016  0.   ] seeds [ 0.    -0.007 -0.007]
+CELL edge_70mm|245Nexpert_filtered GT 0.000 [0. 0.] seeds [0.] raw 0.020 air 0.00 tab 0.00 {'held_not_at_goal': 146, 'trivial_lost': 1, 'trivial_success': 3}
+CELL edge_70mm|245Nexpert_size_aware GT 0.986 [0.966 1.   ] seeds [0.986] raw 0.987 air 1.00 tab 0.97 {'grasp_transport_success': 144, 'trivial_success': 4, 'held_not_at_goal': 2}
+CELL edge_70mm|245Nclean           GT 0.014 [0.   0.03] seeds [0.014 0.014 0.014] raw 0.018 air 0.00 tab 0.02 {'never_grasped': 322, 'held_not_at_goal': 85, 'grasp_transport_success': 6, 'trivial_lost': 12, 'dropped': 23, 'success_without_grasp': 2}
+CELL edge_70mm|245Nv2              GT 0.998 [0.986 1.   ] seeds [1.    1.    0.993] raw 0.998 air 1.00 tab 1.00 {'grasp_transport_success': 437, 'trivial_success': 12, 'held_not_at_goal': 1}
+CELL    delta v2 - clean: +0.984 [0.966 0.998] seeds [0.986 0.986 0.979]
+CELL    delta v2 - expert_filtered: +0.998 [0.986 1.   ] seeds [1.    1.    0.993]
+CELL    delta v2 - expert_size_aware: +0.011 [-0.007  0.034] seeds [0.014 0.014 0.007]
+CELL edge_80mm|245Nexpert_filtered GT 0.000 [0. 0.] seeds [0.] raw 0.013 air 0.00 tab 0.00 {'held_not_at_goal': 146, 'trivial_lost': 2, 'trivial_success': 2}
+CELL edge_80mm|245Nexpert_size_aware GT 0.986 [0.966 1.   ] seeds [0.986] raw 0.987 air 1.00 tab 0.97 {'grasp_transport_success': 144, 'trivial_success': 4, 'held_not_at_goal': 2}
+CELL edge_80mm|245Nclean           GT 0.007 [0.    0.023] seeds [0.    0.014 0.007] raw 0.009 air 0.00 tab 0.01 {'never_grasped': 314, 'held_not_at_goal': 70, 'trivial_lost': 11, 'dropped': 51, 'trivial_success': 1, 'grasp_transport_success': 3}
+CELL edge_80mm|245Nv2              GT 0.614 [0.516 0.703] seeds [0.671 0.534 0.637] raw 0.620 air 0.76 tab 0.45 {'grasp_transport_success': 269, 'held_not_at_goal': 156, 'trivial_success': 10, 'never_grasped': 8, 'dropped': 5, 'trivial_lost': 2}
+CELL    delta v2 - clean: +0.607 [0.507 0.701] seeds [0.671 0.521 0.63 ]
+CELL    delta v2 - expert_filtered: +0.614 [0.516 0.703] seeds [0.671 0.534 0.637]
+CELL    delta v2 - expert_size_aware: -0.372 [-0.47  -0.281] seeds [-0.315 -0.452 -0.349]
+CELL mass_0.2kg|245Nexpert_filtered GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL mass_0.2kg|245Nexpert_size_aware GT 1.000 [1. 1.] seeds [1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 146, 'trivial_success': 4}
+CELL mass_0.2kg|245Nclean           GT 0.840 [0.76  0.918] seeds [0.918 0.788 0.815] raw 0.844 air 0.81 tab 0.87 {'grasp_transport_success': 368, 'held_not_at_goal': 16, 'trivial_success': 12, 'never_grasped': 46, 'dropped': 8}
+CELL mass_0.2kg|245Nv2              GT 1.000 [1. 1.] seeds [1. 1. 1.] raw 1.000 air 1.00 tab 1.00 {'grasp_transport_success': 438, 'trivial_success': 12}
+CELL    delta v2 - clean: +0.160 [0.082 0.24 ] seeds [0.082 0.212 0.185]
+CELL    delta v2 - expert_filtered: +0.000 [0. 0.] seeds [0. 0. 0.]
+CELL    delta v2 - expert_size_aware: +0.000 [0. 0.] seeds [0. 0. 0.]
+CELL mass_8kg|245Nexpert_filtered GT 0.979 [0.952 1.   ] seeds [0.979] raw 0.980 air 1.00 tab 0.95 {'grasp_transport_success': 143, 'held_not_at_goal': 1, 'trivial_success': 4, 'dropped': 2}
+CELL mass_8kg|245Nexpert_size_aware GT 0.979 [0.952 1.   ] seeds [0.979] raw 0.980 air 1.00 tab 0.95 {'grasp_transport_success': 143, 'held_not_at_goal': 1, 'trivial_success': 4, 'dropped': 2}
+CELL mass_8kg|245Nclean           GT 0.671 [0.562 0.776] seeds [0.767 0.575 0.671] raw 0.696 air 0.69 tab 0.65 {'grasp_transport_success': 294, 'held_not_at_goal': 37, 'dropped': 21, 'never_grasped': 79, 'trivial_success': 12, 'success_without_grasp': 7}
+CELL mass_8kg|245Nv2              GT 0.890 [0.836 0.938] seeds [0.863 0.904 0.904] raw 0.904 air 1.00 tab 0.75 {'grasp_transport_success': 390, 'held_not_at_goal': 1, 'never_grasped': 33, 'trivial_success': 12, 'dropped': 9, 'success_without_grasp': 5}
+CELL    delta v2 - clean: +0.219 [0.089 0.347] seeds [0.096 0.329 0.233]
+CELL    delta v2 - expert_filtered: -0.089 [-0.148 -0.034] seeds [-0.116 -0.075 -0.075]
+CELL    delta v2 - expert_size_aware: -0.089 [-0.148 -0.034] seeds [-0.116 -0.075 -0.075]
+CELL goal_wide|245Nexpert_filtered GT 0.953 [0.919 0.987] seeds [0.953] raw 0.953 air 0.92 tab 0.99 {'grasp_transport_success': 142, 'dropped': 6, 'held_not_at_goal': 1, 'trivial_success': 1}
+CELL goal_wide|245Nexpert_size_aware GT 0.953 [0.919 0.987] seeds [0.953] raw 0.953 air 0.92 tab 0.99 {'grasp_transport_success': 142, 'dropped': 6, 'held_not_at_goal': 1, 'trivial_success': 1}
+CELL goal_wide|245Nclean           GT 0.492 [0.412 0.577] seeds [0.55  0.463 0.463] raw 0.498 air 0.39 tab 0.58 {'grasp_transport_success': 220, 'held_not_at_goal': 48, 'never_grasped': 151, 'dropped': 27, 'trivial_success': 3, 'success_without_grasp': 1}
+CELL goal_wide|245Nv2              GT 0.971 [0.946 0.991] seeds [0.96  0.973 0.98 ] raw 0.971 air 0.97 tab 0.97 {'grasp_transport_success': 434, 'never_grasped': 7, 'held_not_at_goal': 5, 'trivial_success': 3, 'dropped': 1}
+CELL    delta v2 - clean: +0.479 [0.389 0.564] seeds [0.409 0.51  0.517]
+CELL    delta v2 - expert_filtered: +0.018 [-0.02   0.056] seeds [0.007 0.02  0.027]
+CELL    delta v2 - expert_size_aware: +0.018 [-0.02   0.056] seeds [0.007 0.02  0.027]
+CELL goal_high|245Nexpert_filtered GT 0.873 [0.82  0.927] seeds [0.873] raw 0.873 air 0.87 tab nan {'grasp_transport_success': 131, 'dropped': 19}
+CELL goal_high|245Nexpert_size_aware GT 0.873 [0.82  0.927] seeds [0.873] raw 0.873 air 0.87 tab nan {'grasp_transport_success': 131, 'dropped': 19}
+CELL goal_high|245Nclean           GT 0.022 [0.    0.053] seeds [0.    0.02  0.047] raw 0.022 air 0.02 tab nan {'dropped': 46, 'never_grasped': 342, 'held_not_at_goal': 52, 'grasp_transport_success': 10}
+CELL goal_high|245Nv2              GT 0.987 [0.964 1.   ] seeds [1.    0.973 0.987] raw 0.987 air 0.99 tab nan {'grasp_transport_success': 444, 'held_not_at_goal': 6}
+CELL    delta v2 - clean: +0.964 [0.924 1.   ] seeds [1.    0.953 0.94 ]
+CELL    delta v2 - expert_filtered: +0.113 [0.06  0.169] seeds [0.127 0.1   0.113]
+CELL    delta v2 - expert_size_aware: +0.113 [0.06  0.169] seeds [0.127 0.1   0.113]
+CELL MACRO original v2 - clean {'delta': 0.292, 'ci95': [0.257, 0.33], 'per_train_seed': [0.263, 0.321, 0.292]}
+CELL MACRO original v2 - expert_filtered {'delta': 0.299, 'ci95': [0.286, 0.312], 'per_train_seed': [0.296, 0.3, 0.3]}
+CELL MACRO original v2 - expert_size_aware {'delta': -0.034, 'ci95': [-0.046, -0.021], 'per_train_seed': [-0.037, -0.032, -0.032]}
+CELL MACRO 245N v2 - clean {'delta': 0.514, 'ci95': [0.453, 0.571], 'per_train_seed': [0.445, 0.558, 0.541]}
+CELL MACRO 245N v2 - expert_filtered {'delta': 0.275, 'ci95': [0.258, 0.293], 'per_train_seed': [0.273, 0.264, 0.288]}
+CELL MACRO 245N v2 - expert_size_aware {'delta': -0.057, 'ci95': [-0.075, -0.04], 'per_train_seed': [-0.06, -0.068, -0.045]}
